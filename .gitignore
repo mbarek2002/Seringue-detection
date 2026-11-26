@@ -1,0 +1,29 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Images d'origine (≈ 400 Mo) : trop lourdes pour Git
+Images/
+images/
+
+# Fichiers générés par les scripts (reconstruits avec 01 → 07)
+dataset/
+dataset_stretch/
+runs/
+resultats/verification/
+resultats/predictions/
+resultats/logs/
+
+# Poids : seuls les poids du modèle final sont versionnés
+*.pt
+!modele_final/best.pt
+
+# Divers
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

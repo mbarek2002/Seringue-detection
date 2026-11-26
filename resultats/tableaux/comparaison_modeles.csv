@@ -1,0 +1,4 @@
+run,modele,epochs,imgsz,batch,lr0,epochs_effectuees,duree_entrainement_min,parametres_M,GFLOPs,taille_Mo,poids,boite_precision,boite_rappel,boite_f1,boite_mAP50,boite_mAP50-95,pose_precision,pose_rappel,pose_f1,pose_mAP50,pose_mAP50-95,inference_ms
+yolov8n-pose,yolov8n-pose.pt,200,640,16,0.01,200,12.85,3.08,8.45,6.43,C:\Users\ihebm\Desktop\projects\seringue\runs\modeles\yolov8n-pose\weights\best.pt,0.9217,0.8899,0.9055,0.957,0.8297,0.4781,0.4559,0.4667,0.4909,0.4656,7.9489
+yolo11n-pose,yolo11n-pose.pt,200,640,16,0.01,200,14.54,2.66,6.75,5.66,C:\Users\ihebm\Desktop\projects\seringue\runs\modeles\yolo11n-pose\weights\best.pt,0.9074,0.9631,0.9344,0.9734,0.8467,0.4868,0.4748,0.4808,0.4954,0.4882,9.5709
+yolo26n-pose,yolo26n-pose.pt,200,640,16,0.01,200,17.94,2.7,6.4,5.88,C:\Users\ihebm\Desktop\projects\seringue\runs\modeles\yolo26n-pose\weights\best.pt,0.9115,0.8846,0.8979,0.9446,0.7704,0.4578,0.4681,0.4629,0.4878,0.4679,9.2077

@@ -1,0 +1,17 @@
+,valeur
+images,51.0
+seringues_reelles,51.0
+detectees,51.0
+faux_negatifs,0.0
+faux_positifs,7.0
+iou_moyen,0.852
+exactitude_type_%,90.2
+exactitude_couleur_%,92.2
+erreur_volume_moy_ml,1.27
+erreur_volume_mediane_ml,0.28
+seringues_avec_liquide,39.0
+erreur_volume_moy_ml_avec_liquide,1.45
+erreur_volume_mediane_ml_avec_liquide,0.24
+erreur_volume_moy_ml_seringue_10,0.26
+erreur_volume_moy_ml_seringue_20,0.27
+erreur_volume_moy_ml_seringue_60,2.19

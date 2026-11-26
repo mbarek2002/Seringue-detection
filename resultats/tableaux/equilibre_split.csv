@@ -1,0 +1,11 @@
+seringue,liquide,total,train,val,test,train_ancien,train_nouveau,val_ancien,val_nouveau,test_ancien,test_nouveau,part_test_%
+seringue_10,liquide_transparent,29,19,5,5,12,7,3,2,3,2,17.2
+seringue_10,vide,26,18,4,4,0,18,0,4,0,4,15.4
+seringue_20,liquide_marron,64,46,9,9,46,0,9,0,9,0,14.1
+seringue_20,liquide_orange,20,14,3,3,14,0,3,0,3,0,15.0
+seringue_20,liquide_transparent,20,14,3,3,14,0,3,0,3,0,15.0
+seringue_20,vide,14,10,2,2,10,0,2,0,2,0,14.3
+seringue_60,liquide_marron,22,16,3,3,16,0,3,0,3,0,13.6
+seringue_60,liquide_orange,40,28,6,6,28,0,6,0,6,0,15.0
+seringue_60,liquide_transparent,66,46,10,10,42,4,9,1,9,1,15.2
+seringue_60,vide,36,24,6,6,11,13,3,3,3,3,16.7

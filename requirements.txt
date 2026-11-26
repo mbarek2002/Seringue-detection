@@ -1,0 +1,8 @@
+ultralytics>=8.3
+numpy
+pandas
+matplotlib>=3.9
+pillow
+pillow-heif
+pyyaml
+albumentations>=2.0   # flou et niveaux de gris (recettes Roboflow, script 08)

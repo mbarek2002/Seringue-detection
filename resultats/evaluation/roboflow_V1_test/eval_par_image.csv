@@ -1,0 +1,59 @@
+image,statut,iou,type_reel,type_predit,couleur_reelle,couleur_predite,volume_reel,volume_predit,erreur_volume,confiance
+frame10ML_1099_crop0,détectée,0.817,seringue_10,seringue_10,transparent,transparent,3.53,3.83,0.3,0.999
+frame10ML_1100_crop0,détectée,0.823,seringue_10,seringue_10,transparent,transparent,3.41,3.91,0.5,0.999
+frame10ML_1103_crop0,détectée,0.853,seringue_10,seringue_10,transparent,transparent,3.97,3.88,0.08,0.999
+frame20ML2_0830_crop0,détectée,0.926,seringue_20,seringue_20,transparent,transparent,16.14,,,0.998
+frame20ML2_0831_crop0,détectée,0.913,seringue_20,seringue_20,transparent,transparent,20.0,18.3,1.7,0.998
+frame20ML2_0834_crop0,détectée,0.895,seringue_20,seringue_20,transparent,transparent,19.93,,,0.998
+frame60ML_0163_crop0,détectée,0.972,seringue_60,seringue_60,transparent,transparent,19.22,20.15,0.93,0.996
+frame60ML_0165_crop0,détectée,0.984,seringue_60,seringue_60,transparent,transparent,19.65,19.75,0.1,0.997
+frame60ML_0166_crop0,détectée,0.988,seringue_60,seringue_60,transparent,transparent,19.61,19.91,0.3,0.998
+frame60ML_1156_crop0,détectée,0.957,seringue_60,seringue_60,transparent,transparent,20.94,21.13,0.19,0.999
+frame60ML_1158_crop0,détectée,0.949,seringue_60,seringue_60,transparent,transparent,21.28,21.23,0.05,0.999
+frame60ML_1162_crop0,détectée,0.965,seringue_60,seringue_60,transparent,transparent,21.44,21.23,0.21,0.999
+frame60ML_1162_crop0,faux positif,,,seringue_60,,vide,,,,0.287
+frame60ML_1164_crop0,détectée,0.942,seringue_60,seringue_60,transparent,transparent,21.09,20.97,0.12,0.999
+frame60ML_1164_crop0,faux positif,,,seringue_60,,vide,,,,0.569
+frame60ML_1165_crop0,détectée,0.959,seringue_60,seringue_60,transparent,transparent,21.48,21.09,0.39,0.999
+frame60ML_1165_crop0,faux positif,,,seringue_60,,vide,,,,0.32
+frame60ML_1168_crop0,détectée,0.944,seringue_60,seringue_60,transparent,transparent,21.69,21.05,0.64,0.999
+frame60ML_1168_crop0,faux positif,,,seringue_60,,vide,,,,0.269
+IMG_3175,détectée,0.805,seringue_60,seringue_60,vide,vide,1.14,0.33,0.81,0.989
+IMG_3176,détectée,0.837,seringue_60,seringue_60,vide,vide,0.0,0.34,0.34,0.993
+IMG_3177,détectée,0.625,seringue_60,seringue_60,vide,vide,0.92,0.0,0.92,0.994
+IMG_3190,détectée,0.654,seringue_20,seringue_20,vide,vide,0.3,0.26,0.05,0.99
+IMG_3191,détectée,0.922,seringue_20,seringue_20,vide,vide,0.28,0.0,0.28,0.997
+IMG_3211,détectée,0.894,seringue_60,seringue_60,marron,marron,41.07,41.56,0.49,0.999
+IMG_3212,détectée,0.81,seringue_60,seringue_20,marron,vide,41.0,13.38,27.62,0.51
+IMG_3212,faux positif,,,seringue_60,,marron,,,,0.789
+IMG_3213,détectée,0.956,seringue_60,seringue_60,marron,orange,42.38,42.53,0.15,0.999
+IMG_3243,détectée,0.795,seringue_20,seringue_20,marron,marron,14.74,14.74,0.0,0.998
+IMG_3244,détectée,0.873,seringue_20,seringue_20,marron,marron,14.72,14.38,0.34,0.998
+IMG_3245,détectée,0.662,seringue_20,seringue_20,marron,orange,14.81,14.75,0.06,0.996
+IMG_3246,détectée,0.895,seringue_20,seringue_20,marron,marron,14.43,14.62,0.19,0.998
+IMG_3247,détectée,0.968,seringue_20,seringue_20,marron,marron,14.32,14.59,0.27,0.998
+IMG_3282,détectée,0.841,seringue_60,seringue_60,orange,orange,16.91,16.47,0.44,0.998
+IMG_3283,détectée,0.865,seringue_60,seringue_60,orange,orange,17.68,17.55,0.13,0.996
+IMG_3284,détectée,0.736,seringue_60,seringue_60,orange,orange,17.06,16.18,0.87,0.997
+IMG_3285,détectée,0.734,seringue_60,seringue_60,orange,orange,17.19,16.86,0.32,0.998
+IMG_3286,détectée,0.699,seringue_60,seringue_60,orange,orange,17.11,17.7,0.59,0.992
+IMG_3287,détectée,0.77,seringue_60,seringue_20,orange,orange,17.2,5.86,11.34,0.945
+IMG_3305,détectée,0.956,seringue_20,seringue_20,orange,orange,18.88,,,0.999
+IMG_3306,détectée,0.909,seringue_20,seringue_20,orange,orange,18.88,18.61,0.27,0.999
+IMG_3307,détectée,0.843,seringue_20,seringue_20,orange,orange,18.76,18.91,0.15,0.999
+IMG_3334,détectée,0.839,seringue_20,seringue_20,marron,marron,10.96,10.84,0.12,0.998
+IMG_3335,détectée,0.893,seringue_20,seringue_20,marron,marron,10.77,10.64,0.13,0.998
+IMG_3336,détectée,0.877,seringue_20,seringue_20,marron,marron,11.04,11.09,0.06,0.998
+IMG_3337,détectée,0.86,seringue_20,seringue_20,marron,marron,11.25,11.35,0.1,0.998
+T_IMG_3232,détectée,0.813,seringue_60,seringue_60,vide,vide,0.74,1.35,0.61,0.998
+T_IMG_3233,détectée,0.846,seringue_60,seringue_60,vide,vide,0.21,3.08,2.88,0.993
+T_IMG_3234,détectée,0.883,seringue_60,seringue_10,vide,vide,40.04,,,0.984
+T_IMG_3234,faux positif,,,seringue_60,,vide,,,,0.623
+T_IMG_3240,détectée,0.805,seringue_60,seringue_60,transparent,vide,29.41,,,0.874
+T_IMG_3263,détectée,0.852,seringue_10,seringue_60,vide,vide,0.48,0.91,0.43,0.989
+T_IMG_3264,détectée,0.869,seringue_10,seringue_10,vide,vide,0.66,0.69,0.03,0.996
+T_IMG_3265,détectée,0.768,seringue_10,seringue_10,vide,vide,0.4,0.68,0.28,0.883
+T_IMG_3266,détectée,0.727,seringue_10,seringue_60,vide,vide,0.4,,,0.879
+T_IMG_3266,faux positif,,,seringue_10,,vide,,,,0.669
+T_IMG_3276,détectée,0.686,seringue_10,seringue_10,transparent,transparent,3.81,,,0.997
+T_IMG_3277,détectée,0.823,seringue_10,seringue_10,transparent,transparent,3.74,3.57,0.18,0.986

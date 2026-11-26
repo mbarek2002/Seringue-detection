@@ -1,0 +1,2631 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>4759410</id>
+      <size>285</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-11-23 20:02:27.973064+00:00</created>
+      <updated>2026-11-24 11:39:39.856621+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>284</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>4755894</id>
+          <start>0</start>
+          <stop>284</stop>
+          <url>https://app.cvat.ai/api/jobs/4759410/dataset/export/api/jobs/4759410</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>sokayna</username>
+        <email>sokaynachaoui@gmail.com</email>
+      </owner>
+      <assignee>
+        <username>kossai01</username>
+        <email>koussay.guedry@gmail.com</email>
+      </assignee>
+      <labels>
+        <label>
+          <name>seringue_10</name>
+          <color>#d187c7</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>seringue_20</name>
+          <color>#26f6ec</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>seringue_60</name>
+          <color>#73b5c6</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>liquide_marron</name>
+          <color>#44865b</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>liquide_orange</name>
+          <color>#248ad2</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>liquide_transparent</name>
+          <color>#b5727f</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>points_volume</name>
+          <color>#de76c7</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-11-24 18:03:52.218063+00:00</dumped>
+  </meta>
+  <image id="0" name="IMG_3161.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1409.34,1887.82;1690.80,1871.27;1657.69,3965.67" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1194.10" ytl="1622.92" xbr="2104.70" ybr="4619.70" z_order="0">
+    </box>
+  </image>
+  <image id="1" name="IMG_3162.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1271.06" ytl="1284.19" xbr="2020.76" ybr="4026.44" rotation="17.27" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1897.76,1498.74;2088.16,1548.41;1434.17,3303.41" z_order="0">
+    </points>
+  </image>
+  <image id="2" name="IMG_3163.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="629.17" ytl="2532.14" xbr="3366.13" ybr="3305.49" rotation="316.55" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2717.30,2036.83;2808.37,2119.61;1417.62,3361.35" z_order="0">
+    </points>
+  </image>
+  <image id="3" name="IMG_3164.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1624.27" ytl="1707.26" xbr="2411.14" ybr="4335.66" rotation="66.42" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2973.93,2459.02;3040.16,2574.92;1376.23,3262.01" z_order="0">
+    </points>
+  </image>
+  <image id="4" name="IMG_3165.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="709.49" ytl="2844.03" xbr="3135.66" ybr="3671.68" rotation="0.58" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="3007.04,3386.19;2998.77,3535.20;1417.62,3228.90" z_order="0">
+    </points>
+  </image>
+  <image id="5" name="IMG_3166.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="697.41,1871.27;887.81,1738.81;1757.03,3353.07" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1008.43" ytl="1434.29" xbr="1839.57" ybr="4090.67" rotation="326.31" z_order="0">
+    </box>
+  </image>
+  <image id="6" name="IMG_3167.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-879.45" ytl="2157.00" xbr="4626.00" ybr="3628.40" rotation="248.45" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="677.00,868.00;1087.00,698.00;2347.00,4458.00" z_order="0">
+    </points>
+  </image>
+  <image id="7" name="IMG_3168.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-428.00" ytl="2443.00" xbr="4692.00" ybr="3853.00" rotation="270.00" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2187.00,948.00;2537.00,948.00;2077.00,4598.00" z_order="0">
+    </points>
+  </image>
+  <image id="8" name="IMG_3169.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-65.46" ytl="2757.82" xbr="4134.71" ybr="4007.66" rotation="270.47" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2097.00,1448.00;2367.00,1448.00;1917.00,4278.00" z_order="0">
+    </points>
+  </image>
+  <image id="9" name="IMG_3170.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="2907.00,1898.00;3197.00,2038.00;1697.00,4388.00" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="148.74" ytl="3109.87" xbr="4283.76" ybr="4120.93" rotation="299.23" z_order="0">
+    </box>
+  </image>
+  <image id="10" name="IMG_3171.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-144.92" ytl="3030.01" xbr="3938.92" ybr="3895.99" rotation="290.80" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2417.00,1718.00;2657.00,1808.00;1577.00,4328.00" z_order="0">
+    </points>
+  </image>
+  <image id="11" name="IMG_3172.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1180.56" ytl="1850.57" xbr="2071.77" ybr="4945.27" rotation="335.33" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2087.00,4668.00;2337.00,4558.00;1357.00,2728.00" z_order="0">
+    </points>
+  </image>
+  <image id="12" name="IMG_3173.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="615.45" ytl="3253.01" xbr="3335.47" ybr="4093.00" rotation="359.79" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="3127.00,3578.00;3147.00,3778.00;1297.00,3628.00" z_order="0">
+    </points>
+  </image>
+  <image id="13" name="IMG_3174.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1457.17" ytl="2212.77" xbr="2692.68" ybr="6234.40" rotation="117.64" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="3687.00,4968.00;3557.00,5258.00;1137.00,3738.00" z_order="0">
+    </points>
+  </image>
+  <image id="14" name="IMG_3175.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-869.55" ytl="3015.78" xbr="4447.74" ybr="4324.40" rotation="43.50" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="3647.00,5158.00;3437.00,5458.00;647.00,2788.00" z_order="0">
+    </points>
+  </image>
+  <image id="15" name="IMG_3176.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="3707.00,1138.00;3937.00,1398.00;917.00,3558.00" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-451.54" ytl="2142.41" xbr="4728.94" ybr="3276.30" rotation="319.98" z_order="0">
+    </box>
+  </image>
+  <image id="16" name="IMG_3177.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="977.00" ytl="938.00" xbr="1797.00" ybr="3848.00" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1277.00,1028.00;1547.00,1028.00;1387.00,2878.00" z_order="0">
+    </points>
+  </image>
+  <image id="17" name="IMG_3178.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1357.00,1838.00;1617.00,1838.00;1477.00,3578.00" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1221.87" ytl="1511.39" xbr="1912.13" ybr="4524.61" rotation="359.43" z_order="0">
+    </box>
+  </image>
+  <image id="18" name="IMG_3179.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1747.00,1888.00;1967.00,1958.00;1357.00,3598.00" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1.57" ytl="2555.93" xbr="3034.25" ybr="3475.72" rotation="288.14" z_order="0">
+    </box>
+  </image>
+  <image id="19" name="IMG_3180.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="267.89" ytl="2598.01" xbr="3272.35" ybr="3511.52" rotation="311.89" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2377.00,2128.00;2567.00,2288.00;1297.00,3588.00" z_order="0">
+    </points>
+  </image>
+  <image id="20" name="IMG_3181.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="3057.00,3238.00;3087.00,3498.00;1227.00,3428.00" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="150.93" ytl="3117.96" xbr="3413.08" ybr="3748.04" rotation="358.95" z_order="0">
+    </box>
+  </image>
+  <image id="21" name="IMG_3182.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="451.26" ytl="3761.01" xbr="3473.45" ybr="4498.02" rotation="13.39" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="3257.00,4228.00;3197.00,4508.00;1517.00,3948.00" z_order="0">
+    </points>
+  </image>
+  <image id="22" name="IMG_3183.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="887.00,1888.00;1117.00,1888.00;1157.00,3548.00" z_order="0">
+    </points>
+    <polygon label="seringue_20" source="manual" occluded="0" points="677.00,1578.00;977.00,4438.00;1587.00,4358.00;1287.00,1508.00" z_order="0">
+    </polygon>
+  </image>
+  <image id="23" name="IMG_3184.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="592.97" ytl="1574.92" xbr="1190.60" ybr="4430.12" rotation="335.46" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="287.00,2048.00;517.00,1948.00;1077.00,3508.00" z_order="0">
+    </points>
+  </image>
+  <image id="24" name="IMG_3185.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1777.00,938.00;2067.00,938.00;1947.00,3798.00" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-326.23" ytl="2342.65" xbr="4430.22" ybr="3333.35" rotation="268.55" z_order="0">
+    </box>
+  </image>
+  <image id="25" name="IMG_3186.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1397.00,158.00;1867.00,148.00;1687.00,4338.00" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-1015.84" ytl="2097.97" xbr="4699.85" ybr="3598.03" rotation="268.69" z_order="0">
+    </box>
+  </image>
+  <image id="26" name="IMG_3187.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1757.00,1788.00;2047.00,1788.00;1907.00,4028.00" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1566.96" ytl="1370.24" xbr="2437.05" ybr="5225.76" rotation="359.70" z_order="0">
+    </box>
+  </image>
+  <image id="27" name="IMG_3188.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="37.15" ytl="3084.49" xbr="3815.65" ybr="4047.40" rotation="320.06" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2907.00,2378.00;3097.00,2558.00;1347.00,3948.00" z_order="0">
+    </points>
+  </image>
+  <image id="28" name="IMG_3189.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="749.98" ytl="1652.83" xbr="1430.05" ybr="4783.20" rotation="359.16" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="927.00,1918.00;1187.00,1918.00;1047.00,3718.00" z_order="0">
+    </points>
+  </image>
+  <image id="29" name="IMG_3190.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1965.82,2775.40;2073.54,2775.40;2041.23,3744.96" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1201.96" ytl="3265.54" xbr="2942.10" ybr="3695.40" rotation="269.35" z_order="0">
+    </box>
+  </image>
+  <image id="30" name="IMG_3191.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1183.50,1669.04;1468.57,1669.04;1367.41,4253.08" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="906.50" ytl="1245.58" xbr="1983.00" ybr="5641.53" rotation="359.07" z_order="0">
+    </box>
+  </image>
+  <image id="31" name="IMG_3192.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1192.00" ytl="926.00" xbr="2212.00" ybr="5066.00" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1582.00,1074.00;1262.00,1234.00;1332.00,2114.00;1912.00,2094.00;1872.00,1234.00" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1593.00,1223.00;1623.00,2103.00;1623.00,3623.00" z_order="0">
+    </points>
+  </image>
+  <image id="32" name="IMG_3193.jpeg" width="4284" height="5712">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2259.41,1190.85;1928.40,1200.00;1689.27,1917.33;2231.83,2110.44;2470.92,1393.16" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="2213.43,1282.81;1955.95,2018.48;1468.57,3480.63" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-382.59" ytl="2438.16" xbr="3680.83" ybr="3434.71" rotation="289.66" z_order="0">
+    </box>
+  </image>
+  <image id="33" name="IMG_3194.jpeg" width="4284" height="5712">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="3224.98,2018.48;2884.73,1917.33;2277.81,2561.04;2746.80,2974.85;3344.53,2349.53" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-107.08" ytl="2875.38" xbr="4062.15" ybr="3896.14" rotation="313.66" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="3096.24,2110.44;2489.31,2781.74;1450.18,3912.83" z_order="0">
+    </points>
+  </image>
+  <image id="34" name="IMG_3195.jpeg" width="4284" height="5712">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="3914.67,2487.47;3510.06,2229.99;2590.47,2882.90;3031.87,3554.20;4061.81,2984.05" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1924.18" ytl="1341.38" xbr="3010.93" ybr="5624.84" rotation="58.64" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="3629.60,2698.98;2700.82,3296.71;1440.98,4096.75" z_order="0">
+    </points>
+  </image>
+  <image id="35" name="IMG_3196.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1241.05" ytl="807.88" xbr="2256.25" ybr="5503.57" rotation="330.27" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="567.37,1310.40;374.26,1613.86;797.27,2331.14;1367.41,2018.48;935.21,1292.01" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="613.35,1402.36;1082.34,2174.81;1974.34,3692.13" z_order="0">
+    </points>
+  </image>
+  <image id="36" name="IMG_3197.jpeg" width="3024" height="4032">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-345.67" ytl="1496.09" xbr="3372.69" ybr="2469.65" rotation="270.30" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1503.78,184.77;1276.60,288.60;1250.60,820.90;1731.00,814.40;1711.50,275.60" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1503.78,210.73;1490.80,807.92;1497.29,2106.17" z_order="0">
+    </points>
+  </image>
+  <image id="37" name="IMG_3198.jpeg" width="3024" height="4032">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-941.94" ytl="1418.32" xbr="3112.20" ybr="2618.00" rotation="268.32" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="893.61,54.94;646.94,197.75;679.40,788.50;1218.20,730.00;1153.26,145.82" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="906.59,61.44;945.54,743.01;1068.87,2274.94" z_order="0">
+    </points>
+  </image>
+  <image id="38" name="IMG_3199.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="757.29,321.08;893.61,1190.91;1088.35,2644.94" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="737.82,243.19;452.21,386.00;595.01,1216.87;1179.22,1138.98;1062.38,334.07" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-937.69" ytl="1507.36" xbr="2947.77" ybr="2210.00" rotation="259.22" z_order="0">
+    </box>
+  </image>
+  <image id="39" name="IMG_3200.jpeg" width="3024" height="4032">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-719.63" ytl="1476.13" xbr="2890.15" ybr="2149.94" rotation="277.73" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1307.55,294.18;969.04,366.20;853.80,1230.48;1444.39,1324.12;1588.44,495.85" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1285.94,409.42;1127.49,1302.51;911.42,2663.75" z_order="0">
+    </points>
+  </image>
+  <image id="40" name="IMG_3201.jpeg" width="4032" height="3024">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1604.72" ytl="-59.21" xbr="2423.09" ybr="3941.20" rotation="84.49" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="3963.95,1592.58;3742.48,1376.51;3186.10,1457.54;3294.14,1970.70;3899.13,1868.07" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="3947.75,1592.58;3299.54,1711.42;1868.07,1927.49" z_order="0">
+    </points>
+  </image>
+  <image id="41" name="IMG_3202.jpeg" width="4032" height="3024">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="4032.00,1422.46;3866.72,1219.86;3294.10,1295.50;3440.00,1851.90;4032.00,1738.84" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-90.73" ytl="1445.48" xbr="4112.47" ybr="2171.19" rotation="352.24" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="4028.77,1333.30;3375.16,1516.96;1846.46,1760.04" z_order="0">
+    </points>
+  </image>
+  <image id="42" name="IMG_3203.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-141.80" ytl="2645.74" xbr="3735.46" ybr="3410.99" rotation="270.00" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1761.12,1263.20;1526.44,1365.23;1536.64,2579.42;2006.00,2579.42;1985.59,1365.23" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1750.91,1324.42;1781.52,2589.63;1801.93,3171.22" z_order="0">
+    </points>
+  </image>
+  <image id="43" name="IMG_3204.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="2077.42,1610.11;1567.25,2701.86;1322.37,3161.01" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-434.76" ytl="2655.99" xbr="3198.22" ybr="3383.78" rotation="297.64" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2148.84,1538.68;1893.80,1528.50;1383.59,2569.22;1740.71,2742.68;2291.69,1732.55" z_order="0">
+    </polygon>
+  </image>
+  <image id="44" name="IMG_3205.jpeg" width="4284" height="5712">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2281.49,1548.89;2057.01,1477.46;1291.76,2416.17;1618.27,2712.07;2393.72,1783.56" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-551.51" ytl="2438.54" xbr="3074.47" ybr="3249.12" rotation="312.25" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2210.06,1620.31;1455.02,2579.42;1128.51,3028.37" z_order="0">
+    </points>
+  </image>
+  <image id="45" name="IMG_3206.jpeg" width="3024" height="4032">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-777.71" ytl="2029.95" xbr="3070.24" ybr="2876.95" rotation="296.71" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1948.56,935.19;1624.45,913.58;1012.25,2166.79;1466.00,2397.26;2128.62,1165.66" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1876.54,1043.22;1206.72,2325.24;961.84,2908.63" z_order="0">
+    </points>
+  </image>
+  <image id="46" name="IMG_3207.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1398.93" ytl="1447.90" xbr="2215.22" ybr="5210.79" rotation="359.85" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1822.34,1599.90;1567.25,1712.14;1577.46,2905.93;2026.40,2905.93;2036.61,1701.94" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1812.13,1681.53;1801.93,2895.73;1801.93,3456.91" z_order="0">
+    </points>
+  </image>
+  <image id="47" name="IMG_3208.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1169.32,1763.16;1444.81,2936.54;1577.46,3446.71" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1148.92,1691.73;965.26,1824.38;1220.34,2977.35;1659.08,2875.32;1393.80,1742.75" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1170.46" ytl="1488.31" xbr="1904.90" ybr="5160.28" rotation="348.57" z_order="0">
+    </box>
+  </image>
+  <image id="48" name="IMG_3209.jpeg" width="4284" height="5712">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="618.35,1916.21;465.30,2069.26;1016.27,3038.57;1383.59,2814.10;842.82,1885.60" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="638.75,1946.82;1210.14,2926.34;1475.42,3385.49" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1078.69" ytl="1560.52" xbr="1837.31" ybr="5161.70" rotation="331.98" z_order="0">
+    </box>
+  </image>
+  <image id="49" name="IMG_3210.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-206.02" ytl="3134.62" xbr="3273.76" ybr="3785.28" rotation="222.27" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="271.43,2405.97;210.21,2579.42;944.85,3252.84;1220.34,2997.76;465.30,2324.34" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="302.04,2416.17;1087.70,3110.00;1455.02,3436.50" z_order="0">
+    </points>
+  </image>
+  <image id="50" name="IMG_3211.jpeg" width="4284" height="5712">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2097.83,1283.60;1781.52,1395.84;1648.88,3018.17;2250.88,3058.98;2393.72,1436.65" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1399.09" ytl="1069.44" xbr="2451.02" ybr="5764.42" rotation="8.23" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2067.22,1395.84;1934.57,3058.98;1863.15,3824.23" z_order="0">
+    </points>
+  </image>
+  <image id="51" name="IMG_3212.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1622.66" ytl="1507.45" xbr="2389.34" ybr="5263.52" rotation="66.07" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="3577.31,2589.63;3363.04,2456.98;2291.69,2977.35;2495.76,3365.08;3567.10,2824.30" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="3475.27,2599.83;2393.72,3140.61;1893.76,3395.69" z_order="0">
+    </points>
+  </image>
+  <image id="52" name="IMG_3213.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1136.59" ytl="279.16" xbr="2163.04" ybr="5735.60" rotation="354.32" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1465.22,569.37;1077.49,732.62;1240.75,2834.51;1965.18,2783.49;1852.95,732.62" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1455.02,671.40;1608.07,2824.30;1648.88,3722.19" z_order="0">
+    </points>
+  </image>
+  <image id="53" name="IMG_3214.jpeg" width="4284" height="5712">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1444.81,620.39;1108.10,783.64;1128.51,1375.43;1761.12,1355.03;1761.12,793.84" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1135.71" ytl="362.56" xbr="1953.00" ybr="4757.76" rotation="357.14" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1424.41,742.83;1434.61,1355.03;1506.03,3038.57" z_order="0">
+    </points>
+  </image>
+  <image id="54" name="IMG_3215.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1113.09,755.13;1127.49,1216.08;1177.91,2382.86" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1113.09,697.51;904.22,769.53;904.22,1208.88;1372.40,1201.70;1350.76,755.13" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="918.40" ytl="443.90" xbr="1502.00" ybr="3587.00" rotation="358.44" z_order="0">
+    </box>
+  </image>
+  <image id="55" name="IMG_3216.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1365.17,791.14;1336.36,1172.87;1278.74,2238.81" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1372.37,733.52;1163.50,791.14;1141.90,1151.26;1538.02,1187.27;1574.04,848.76" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="932.45" ytl="563.78" xbr="1706.29" ybr="3420.78" rotation="6.66" z_order="0">
+    </box>
+  </image>
+  <image id="56" name="IMG_3217.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="892.53" ytl="762.17" xbr="1683.01" ybr="3769.01" rotation="38.00" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2034.99,1259.29;1782.90,1590.60;1120.29,2498.10" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2078.20,1208.88;1862.13,1151.26;1631.66,1460.96;1948.56,1720.24;2193.44,1396.14" z_order="0">
+    </polygon>
+  </image>
+  <image id="57" name="IMG_3218.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2503.14,1518.58;2294.27,1424.95;1977.37,1626.61;2243.85,1950.72;2531.95,1727.45" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-124.43" ytl="1900.82" xbr="2897.94" ybr="2735.54" rotation="326.16" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2438.32,1547.39;2128.62,1770.66;1242.73,2411.67" z_order="0">
+    </points>
+  </image>
+  <image id="58" name="IMG_3219.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="2539.15,1590.60;2215.04,1799.47;1307.55,2404.47" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-42.28" ytl="1957.75" xbr="2975.87" ybr="2814.24" rotation="333.93" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2589.57,1576.20;2402.31,1468.16;2107.01,1648.22;2330.28,1986.73;2632.78,1792.27" z_order="0">
+    </polygon>
+  </image>
+  <image id="59" name="IMG_3220.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1876.54,2887.02;1725.29,2591.73;1350.76,1727.45" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-104.41" ytl="1481.57" xbr="2625.89" ybr="2146.21" rotation="66.13" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1883.74,2915.83;1660.50,2937.40;1538.02,2649.35;1876.53,2505.30;1998.97,2771.79" z_order="0">
+    </polygon>
+  </image>
+  <image id="60" name="IMG_3221.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="26.41" ytl="1902.46" xbr="2783.72" ybr="2515.46" rotation="263.94" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1566.83,3304.76;1336.40,3261.50;1300.35,2793.39;1703.68,2750.18;1775.70,3175.12" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1559.63,3196.72;1502.01,2750.18;1379.57,1727.45" z_order="0">
+    </points>
+  </image>
+  <image id="61" name="IMG_3222.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="363.52" ytl="1850.67" xbr="2453.25" ybr="2526.13" rotation="257.14" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1552.43,2778.99;1451.60,2418.87;1264.34,1662.63" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1552.40,2930.20;1336.40,2937.40;1257.13,2555.72;1660.46,2440.48;1782.90,2836.61" z_order="0">
+    </polygon>
+  </image>
+  <image id="62" name="IMG_3223.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="904.29" ytl="429.30" xbr="1408.65" ybr="3479.31" rotation="358.65" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1127.49,639.89;904.22,726.32;904.22,1136.85;1365.17,1144.06;1357.97,740.73" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1120.29,711.92;1141.90,1144.06;1105.88,2289.23" z_order="0">
+    </points>
+  </image>
+  <image id="63" name="IMG_3224.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="-469.44" ytl="1618.03" xbr="2491.39" ybr="2237.79" rotation="301.37" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1653.26,841.56;1437.20,783.90;1235.53,1115.25;1574.04,1360.13;1804.51,1007.21" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1610.05,884.77;1393.98,1252.09;803.39,2188.40" z_order="0">
+    </points>
+  </image>
+  <image id="64" name="IMG_3225.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="777.32" ytl="645.80" xbr="1425.58" ybr="3556.04" rotation="50.54" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1977.37,1295.31;1710.88,1547.39;875.41,2246.01" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2049.39,1244.89;1833.32,1165.66;1581.24,1367.33;1826.12,1691.43;2114.21,1475.36" z_order="0">
+    </polygon>
+  </image>
+  <image id="65" name="IMG_3226.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2085.40,2390.06;1919.75,2469.29;1660.46,2210.00;1926.95,1972.33;2179.03,2210.00" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="885.17" ytl="131.92" xbr="1491.01" ybr="2933.14" rotation="134.37" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2099.81,2361.25;1826.12,2109.17;1113.09,1360.13" z_order="0">
+    </points>
+  </image>
+  <image id="66" name="IMG_3227.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1170.71,971.20;1185.11,1424.95;1199.51,2577.32" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1163.50,870.37;933.03,956.80;947.43,1388.94;1422.79,1381.73;1408.38,949.59" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-305.72" ytl="1915.16" xbr="2774.15" ybr="2441.30" rotation="266.99" z_order="0">
+    </box>
+  </image>
+  <image id="67" name="IMG_3228.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1177.91,575.07;839.40,711.92;846.60,1316.91;1487.61,1352.92;1502.01,726.32" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1163.50,683.11;1141.90,1352.92;1113.09,3052.68" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="810.57" ytl="302.90" xbr="1610.05" ybr="4055.35" rotation="0.22" z_order="0">
+    </box>
+  </image>
+  <image id="68" name="IMG_3229.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1228.32,1367.33;1062.67,1432.15;1048.27,1749.05;1350.76,1763.46;1372.37,1453.76" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1221.12,1439.35;1192.31,1763.46;1170.71,2606.13" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="936.57" ytl="1218.32" xbr="1433.60" ybr="3576.14" rotation="0.53" z_order="0">
+    </box>
+  </image>
+  <image id="69" name="IMG_3230.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1170.71,791.14;990.65,848.76;947.40,1828.30;1321.95,1842.68;1372.37,891.97" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1163.50,863.17;1113.09,1893.10;1105.88,2238.81" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="846.81" ytl="602.11" xbr="1451.40" ybr="3817.70" rotation="1.55" z_order="0">
+    </box>
+  </image>
+  <image id="70" name="IMG_3231.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1192.31,1028.82;997.85,1100.84;1033.86,2109.17;1401.18,2080.36;1386.78,1093.64" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="972.49" ytl="820.89" xbr="1535.14" ybr="3897.74" rotation="358.28" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1185.11,1108.04;1221.12,2087.56;1228.32,2447.68" z_order="0">
+    </points>
+  </image>
+  <image id="71" name="IMG_3232.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2071.00,942.39;1818.92,906.38;1149.10,1821.08;1538.02,2094.77;2179.03,1165.66" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-815.31" ytl="2098.67" xbr="3055.92" ybr="2781.97" rotation="303.99" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2020.58,992.81;1321.95,1972.33;1055.47,2354.05" z_order="0">
+    </points>
+  </image>
+  <image id="72" name="IMG_3233.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="2639.98,1540.19;1782.90,2116.37;1437.19,2339.65" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2690.40,1518.58;2495.94,1424.95;1674.87,1950.72;1905.34,2274.82;2712.01,1741.85" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1028.48" ytl="744.75" xbr="1724.05" ybr="4212.58" rotation="56.65" z_order="0">
+    </box>
+  </image>
+  <image id="73" name="IMG_3234.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="2639.98,1914.71;1768.50,2267.62;1415.58,2426.07" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2697.60,1893.10;2531.95,1756.26;1667.67,2101.97;1833.32,2462.09;2675.99,2101.97" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1036.56" ytl="969.10" xbr="1687.32" ybr="4165.61" rotation="66.97" z_order="0">
+    </box>
+  </image>
+  <image id="74" name="IMG_3235.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="2712.01,2253.22;1804.51,2346.85;1437.19,2361.25" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2740.82,2260.42;2611.17,2109.17;1746.89,2173.99;1811.71,2548.51;2675.99,2469.29" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-14.42" ytl="1974.60" xbr="2845.59" ybr="2798.32" rotation="354.67" z_order="0">
+    </box>
+  </image>
+  <image id="75" name="IMG_3236.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1730.64" ytl="1348.07" xbr="2230.40" ybr="4439.97" rotation="359.26" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1985.59,1528.48;1812.13,1599.90;1812.13,2508.00;2148.84,2518.20;2169.25,1620.31" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1975.39,1569.29;1965.18,2528.41;1975.39,2875.32" z_order="0">
+    </points>
+  </image>
+  <image id="76" name="IMG_3237.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1812.13,926.49;1842.74,2354.95;1812.13,2824.30" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1822.34,895.88;1577.46,977.50;1597.86,2314.14;2087.62,2314.14;2097.83,977.50" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1561.13" ytl="635.49" xbr="2183.60" ybr="4942.38" rotation="359.08" z_order="0">
+    </box>
+  </image>
+  <image id="77" name="IMG_3238.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1393.98,431.02;1141.90,524.66;1170.71,1734.65;1610.05,1713.04;1631.66,517.45" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-417.67" ytl="1772.02" xbr="3263.44" ybr="2290.77" rotation="268.88" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1372.37,503.05;1386.78,1756.26;1365.17,2173.99" z_order="0">
+    </points>
+  </image>
+  <image id="78" name="IMG_3239.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="2193.44,1302.51;1595.64,1828.28;1336.36,2065.96" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1169.20" ytl="770.15" xbr="1661.97" ybr="3224.91" rotation="47.66" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2258.26,1280.90;2099.81,1216.08;1494.81,1727.45;1710.88,1965.12;2301.47,1439.35" z_order="0">
+    </polygon>
+  </image>
+  <image id="79" name="IMG_3240.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2712.01,1424.95;2495.94,1324.12;1581.24,1921.91;1833.32,2296.43;2769.63,1669.83" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1144.64" ytl="546.27" xbr="1666.07" ybr="4019.46" rotation="56.24" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2654.39,1453.76;1703.68,2087.56;1350.76,2368.45" z_order="0">
+    </points>
+  </image>
+  <image id="80" name="IMG_3241.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="205.59,1518.58;176.78,1655.42;781.78,2116.37;969.04,1864.29;364.04,1424.95" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1062.69" ytl="819.16" xbr="1561.05" ybr="3631.06" rotation="306.43" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="220.00,1532.98;846.60,1972.33;1134.69,2159.59" z_order="0">
+    </points>
+  </image>
+  <image id="81" name="IMG_3242.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="583.31" ytl="3277.26" xbr="4347.09" ybr="3914.89" rotation="7.28" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="812.21,3334.47;1954.98,3507.93;2434.54,3589.55" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="791.80,3334.47;832.62,3538.54;1924.37,3742.60;1995.79,3252.84;904.04,3110.00" z_order="0">
+    </polygon>
+  </image>
+  <image id="82" name="IMG_3243.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1574.04,971.20;1516.42,1936.31;1509.22,2282.03" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1574.04,913.58;1393.98,1000.01;1350.76,1885.90;1703.68,1893.10;1746.89,1000.01" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1228.32" ytl="755.13" xbr="1833.30" ybr="3880.90" z_order="0">
+    </box>
+  </image>
+  <image id="83" name="IMG_3244.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1473.20,575.07;1213.92,683.11;1185.11,1972.33;1667.67,1979.53;1732.49,697.51" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1451.60,675.90;1408.38,2022.74;1386.78,2505.30" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1096.55" ytl="351.75" xbr="1898.05" ybr="4054.18" rotation="3.61" z_order="0">
+    </box>
+  </image>
+  <image id="84" name="IMG_3245.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1545.23,416.62;1458.80,2202.80;1437.19,2829.40" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1131.04" ytl="-13.27" xbr="1981.02" ybr="4029.94" rotation="359.69" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1552.43,315.79;1199.51,445.43;1149.10,2130.78;1790.11,2159.59;1876.53,481.44" z_order="0">
+    </polygon>
+  </image>
+  <image id="85" name="IMG_3246.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1474.55" ytl="611.85" xbr="2173.00" ybr="4278.06" rotation="20.07" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2301.47,971.20;1890.94,2073.16;1732.49,2498.10" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2359.09,884.77;2078.20,920.78;1696.48,1965.12;2114.21,2123.58;2517.54,1057.63" z_order="0">
+    </polygon>
+  </image>
+  <image id="86" name="IMG_3247.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1696.48,776.74;1502.01,819.95;1307.55,1677.03;1646.06,1741.85;1854.93,899.18" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1682.07,812.75;1466.00,1720.24;1379.57,2080.36" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-244.50" ytl="2020.33" xbr="3030.89" ybr="2505.98" rotation="283.61" z_order="0">
+    </box>
+  </image>
+  <image id="87" name="IMG_3248.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1256.89" ytl="997.56" xbr="2229.51" ybr="5694.31" rotation="355.96" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1628.47,1232.58;1322.37,1355.03;1444.81,2916.13;1985.59,2895.73;1924.37,1324.42" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1618.27,1314.21;1720.30,2946.74;1761.12,3711.99" z_order="0">
+    </points>
+  </image>
+  <image id="88" name="IMG_3249.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="2250.88,1355.03;1822.34,2895.73;1638.68,3630.37" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1267.08" ytl="961.17" xbr="2262.97" ybr="5621.77" rotation="15.10" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="2281.49,1232.58;1954.98,1283.60;1597.86,2763.08;2159.05,2936.54;2516.16,1426.45" z_order="0">
+    </polygon>
+  </image>
+  <image id="89" name="IMG_3250.jpeg" width="4284" height="5712">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1986.71,0.00;1536.64,110.22;1271.36,2548.81;2118.23,2671.25;2505.96,304.08;2054.74,0.00" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-1243.47" ytl="2185.16" xbr="4656.00" ybr="3530.02" rotation="280.44" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2026.40,120.42;1659.08,2661.05;1495.83,3763.01" z_order="0">
+    </points>
+  </image>
+  <image id="90" name="IMG_3251.jpeg" width="3024" height="4032">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1033.86,733.52;796.18,884.77;1041.06,2173.99;1574.04,2044.35;1300.35,791.14" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="965.34" ytl="582.06" xbr="1805.95" ybr="4122.89" rotation="347.91" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1019.46,740.73;1293.15,2109.17;1458.80,2915.83" z_order="0">
+    </points>
+  </image>
+  <image id="91" name="IMG_3252.jpeg" width="3024" height="4032">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="925.83,877.57;781.80,1000.00;1012.25,1813.87;1350.76,1713.04;1120.29,920.78" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1086.56" ytl="745.16" xbr="1682.30" ybr="4044.68" rotation="343.76" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="940.23,891.97;1192.31,1749.05;1314.75,2253.22" z_order="0">
+    </points>
+  </image>
+  <image id="92" name="IMG_3253.jpeg" width="4284" height="5712">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="3760.97,2099.87;3475.27,1997.83;2444.74,2926.34;2781.45,3334.47;3842.59,2375.36" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1583.07" ytl="1217.14" xbr="2606.16" ybr="6012.68" rotation="47.59" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="3709.95,2150.88;2597.79,3150.81;2006.00,3660.98" z_order="0">
+    </points>
+  </image>
+  <image id="93" name="IMG_3254.jpeg" width="4284" height="5712">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="3975.24,3130.40;3781.37,2936.54;2475.35,3283.45;2648.81,3834.43;3985.44,3426.30" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1530.32" ytl="1570.09" xbr="2581.98" ybr="5915.62" rotation="75.87" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="3944.63,3150.81;2577.38,3528.33;1812.13,3763.01" z_order="0">
+    </points>
+  </image>
+  <image id="94" name="IMG_3255.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="2138.64,1640.72;2179.45,2783.49;2220.27,3507.93" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1832.50" ytl="1511.80" xbr="2709.90" ybr="5715.80" rotation="359.45" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="2118.23,1589.70;1924.37,1712.14;1954.98,2865.12;2434.54,2834.51;2383.52,1691.73" z_order="0">
+    </polygon>
+  </image>
+  <image id="95" name="IMG_3256.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1374.69" ytl="454.57" xbr="2516.97" ybr="5747.00" rotation="356.23" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1740.71,610.18;1863.15,2497.80;1903.96,3497.72" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1750.91,559.17;1404.00,763.23;1506.03,2538.61;2230.47,2487.59;2087.62,742.83" z_order="0">
+    </polygon>
+  </image>
+  <image id="96" name="IMG_3257.jpeg" width="3024" height="4032">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1173.87" ytl="964.68" xbr="1929.30" ybr="4061.71" rotation="355.24" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1444.39,1108.04;1235.53,1223.28;1307.55,2411.67;1746.89,2375.66;1667.67,1194.47" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1437.19,1208.88;1530.82,2426.07;1581.24,3059.88" z_order="0">
+    </points>
+  </image>
+  <image id="97" name="IMG_3258.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="761.19,1977.43;1679.49,2977.35;2148.84,3538.54" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-147.22" ytl="3111.34" xbr="4516.72" ybr="4069.87" rotation="47.30" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="730.58,1967.22;608.10,2201.90;1455.02,3150.81;1842.74,2844.71;995.87,1885.60" z_order="0">
+    </polygon>
+  </image>
+  <image id="98" name="IMG_3259.jpeg" width="4284" height="5712">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="404.08,2803.90;404.10,3069.20;1373.39,3518.13;1577.46,3058.98;628.55,2661.05" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="169.98" ytl="3209.69" xbr="4624.45" ybr="4196.70" rotation="21.92" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="455.09,2814.10;1495.83,3252.84;2108.03,3548.74" z_order="0">
+    </points>
+  </image>
+  <image id="99" name="IMG_3260.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-269.37" ytl="2761.43" xbr="4138.51" ybr="3475.66" rotation="269.73" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1914.17,1201.98;1883.56,2477.39;1903.96,3518.13" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1934.57,1120.35;1618.27,1222.38;1618.27,2436.58;2189.66,2467.19;2199.86,1232.59" z_order="0">
+    </polygon>
+  </image>
+  <image id="100" name="IMG_3261.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1461.87" ytl="814.10" xbr="2262.30" ybr="5503.40" rotation="342.81" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1281.56,1099.94;1618.27,2263.12;1914.17,3354.88" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1250.95,1028.52;1026.48,1252.99;1332.58,2375.36;1883.56,2242.71;1577.46,1110.15" z_order="0">
+    </polygon>
+  </image>
+  <image id="101" name="IMG_3262.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="373.47,1446.85;1077.49,2365.15;1730.51,3293.66" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="342.86,1365.23;189.80,1671.30;863.23,2548.81;1301.97,2242.71;679.57,1344.82" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1319.27" ytl="821.10" xbr="2100.94" ybr="5511.14" rotation="324.03" z_order="0">
+    </box>
+  </image>
+  <image id="102" name="IMG_3263.jpeg" width="3024" height="4032">
+    <box label="seringue_60" source="manual" occluded="0" xtl="998.11" ytl="707.42" xbr="1660.20" ybr="4036.65" rotation="0.75" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1264.34,769.54;1271.54,1468.16;1257.13,2282.03" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1278.74,762.33;1098.70,856.00;1062.67,1518.58;1487.61,1504.17;1458.80,884.77" z_order="0">
+    </polygon>
+  </image>
+  <image id="103" name="IMG_3264.jpeg" width="3024" height="4032">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="443.27,1108.04;364.00,1295.30;846.60,1900.30;1156.30,1633.82;673.74,1072.03" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="493.68,1129.65;1005.05,1741.85;1545.23,2368.45" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1199.29" ytl="622.05" xbr="1960.97" ybr="4134.70" rotation="319.84" z_order="0">
+    </box>
+  </image>
+  <image id="104" name="IMG_3265.jpeg" width="4284" height="5712">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="393.87,3089.59;557.13,2926.34;1301.97,3110.00;1148.92,3518.13;414.28,3314.06" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="424.48,3079.39;1220.34,3273.25;2016.20,3528.33" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="239.75" ytl="3154.49" xbr="3872.25" ybr="3965.98" rotation="13.15" z_order="0">
+    </box>
+  </image>
+  <image id="105" name="IMG_3266.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1916.52" ytl="1721.69" xbr="2786.48" ybr="5952.08" rotation="287.62" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="455.09,3324.27;659.16,3089.59;1730.51,3395.69;1557.05,3926.26;475.50,3630.37" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="536.72,3314.06;1648.88,3660.98;2628.40,3997.68" z_order="0">
+    </points>
+  </image>
+  <image id="106" name="IMG_3267.jpeg" width="4284" height="5712">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="3250.80,1171.37;2903.89,1120.35;2291.69,2201.90;2822.26,2467.19;3424.26,1457.06" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1705.06" ytl="711.02" xbr="2608.77" ybr="5368.21" rotation="29.50" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="3230.40,1222.38;2556.98,2303.93;1995.79,3303.86" z_order="0">
+    </points>
+  </image>
+  <image id="107" name="IMG_3268.jpeg" width="3024" height="4032">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-533.28" ytl="1558.73" xbr="3921.82" ybr="2419.77" rotation="300.80" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="2683.20,200.55;2301.47,178.94;1660.46,1352.92;2164.63,1648.22;2870.46,474.24" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="2596.77,265.37;1890.94,1496.97;1329.16,2454.88" z_order="0">
+    </points>
+  </image>
+  <image id="108" name="IMG_3269.jpeg" width="3024" height="4032">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1331.47" ytl="556.93" xbr="1970.64" ybr="3735.66" rotation="29.30" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="2330.28,855.96;2114.21,841.56;1696.48,1597.80;2049.39,1763.46;2467.13,1043.22" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="2308.68,891.97;1883.74,1655.42;1509.22,2346.85" z_order="0">
+    </points>
+  </image>
+  <image id="109" name="IMG_3270.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1656.70" ytl="1249.23" xbr="2399.62" ybr="5754.44" rotation="352.80" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1852.95,1467.26;1546.85,1640.72;1648.88,2589.63;2250.88,2538.61;2159.05,1569.29" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1863.15,1538.68;1944.78,2569.22;2128.44,3997.68" z_order="0">
+    </points>
+  </image>
+  <image id="110" name="IMG_3271.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1684.17" ytl="983.36" xbr="2272.99" ybr="4601.55" rotation="350.56" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1761.12,1150.96;1536.64,1283.60;1648.90,2059.10;2118.23,1987.63;2006.00,1222.38" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1771.32,1201.98;1903.96,2038.65;2077.42,3130.40" z_order="0">
+    </points>
+  </image>
+  <image id="111" name="IMG_3272.jpeg" width="3024" height="4032">
+    <box label="seringue_60" source="manual" occluded="0" xtl="971.87" ytl="607.30" xbr="1716.17" ybr="3667.51" rotation="353.18" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1213.92,647.09;1062.67,719.12;1077.10,1244.90;1458.80,1208.90;1437.19,755.13" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1228.32,654.30;1271.54,1187.27;1329.16,2051.55" z_order="0">
+    </points>
+  </image>
+  <image id="112" name="IMG_3273.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-115.68" ytl="1947.88" xbr="4813.81" ybr="2814.88" rotation="286.57" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="2985.52,171.44;2607.99,222.46;2291.69,1293.81;2934.50,1487.67;3271.21,436.73" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="2944.70,222.46;2577.38,1365.23;2128.44,2865.12" z_order="0">
+    </points>
+  </image>
+  <image id="113" name="IMG_3274.jpeg" width="4284" height="5712">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="2699.82,1385.63;2444.74,1395.84;2230.47,2069.26;2628.40,2191.70;2873.28,1508.07" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1950.09" ytl="1180.95" xbr="2551.67" ybr="4559.48" rotation="17.15" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2669.21,1385.63;2414.13,2120.27;2097.83,3099.79" z_order="0">
+    </points>
+  </image>
+  <image id="114" name="IMG_3275.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="2143.02,675.90;1854.93,1605.01;1480.41,2786.19" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1310.11" ytl="340.04" xbr="2092.94" ybr="4186.90" rotation="16.98" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="2186.24,589.48;1883.74,625.49;1624.45,1482.57;2143.02,1669.83;2409.51,783.94" z_order="0">
+    </polygon>
+  </image>
+  <image id="115" name="IMG_3276.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1057.09,1579.50;1659.08,2222.31;2505.96,3130.40" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1920.55" ytl="867.89" xbr="2772.11" ybr="5001.94" rotation="314.70" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="995.87,1528.48;883.63,1803.97;1465.22,2436.58;1832.54,2069.26;1281.56,1457.06" z_order="0">
+    </polygon>
+  </image>
+  <image id="116" name="IMG_3277.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1754.15" ytl="845.45" xbr="2741.16" ybr="5342.29" rotation="289.76" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="220.42,2334.54;434.69,2130.48;1179.50,2406.00;985.70,2926.30;210.21,2650.85" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="220.42,2354.95;1087.70,2640.64;2342.71,3130.40" z_order="0">
+    </points>
+  </image>
+  <image id="117" name="IMG_3278.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="434.69,3426.30;1179.53,3609.96;2322.30,3956.87" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1891.56" ytl="1866.16" xbr="2792.61" ybr="5967.11" rotation="286.06" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="434.69,3416.10;434.69,3660.98;1108.10,3875.24;1261.15,3354.88;638.75,3201.83" z_order="0">
+    </polygon>
+  </image>
+  <image id="118" name="IMG_3279.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="2229.45,683.11;1826.12,1532.98;1350.76,2613.33" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="2251.06,675.90;1962.96,647.09;1617.25,1403.34;2085.40,1605.01;2431.12,870.37" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1192.28" ytl="341.71" xbr="1934.19" ybr="4114.31" rotation="22.69" z_order="0">
+    </box>
+  </image>
+  <image id="119" name="IMG_3280.jpeg" width="4284" height="5712">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1822.34,1334.62;1567.25,1457.06;1557.05,2069.26;2118.23,2089.66;2097.83,1477.46" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1444.81" ytl="1130.60" xbr="2312.10" ybr="4875.17" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1832.54,1426.45;1822.34,2099.87;1883.56,3630.37" z_order="0">
+    </points>
+  </image>
+  <image id="120" name="IMG_3281.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1006.07,1538.68;1210.14,2150.88;1740.71,3681.38" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="975.46,1497.87;761.19,1681.53;944.85,2222.31;1485.63,2069.26;1281.56,1508.07" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-405.88" ytl="2727.80" xbr="3608.58" ybr="3666.97" rotation="251.21" z_order="0">
+    </box>
+  </image>
+  <image id="121" name="IMG_3282.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="1012.95" ytl="893.97" xbr="2053.71" ybr="5395.90" rotation="337.25" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="648.96,1293.80;944.85,1977.43;1720.30,3701.79" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="638.75,1273.40;414.28,1508.07;669.36,2120.27;1281.56,1875.39;975.46,1252.99" z_order="0">
+    </polygon>
+  </image>
+  <image id="122" name="IMG_3283.jpeg" width="3024" height="4032">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-95.86" ytl="1964.17" xbr="3156.34" ybr="2683.08" rotation="249.58" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1041.06,1057.63;1206.72,1605.01;1682.07,2865.42" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1005.05,971.20;824.99,1165.66;997.85,1662.63;1437.19,1525.78;1264.34,1007.21" z_order="0">
+    </polygon>
+  </image>
+  <image id="123" name="IMG_3284.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1087.70,1477.46;1342.78,1977.43;1914.17,3293.66" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1077.50,1446.85;924.45,1630.51;1118.31,2099.87;1577.46,1885.60;1352.98,1457.06" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1389.16" ytl="1179.03" xbr="2267.99" ybr="4744.09" rotation="336.72" z_order="0">
+    </box>
+  </image>
+  <image id="124" name="IMG_3285.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="44.71" ytl="2850.01" xbr="4212.43" ybr="3809.13" rotation="269.16" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2026.40,1518.28;2026.40,2212.10;2097.83,3936.46" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1995.79,1457.06;1720.30,1559.10;1761.12,2212.10;2332.50,2201.90;2301.89,1548.89" z_order="0">
+    </polygon>
+  </image>
+  <image id="125" name="IMG_3286.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="3424.26,1457.06;3046.74,2048.85;2097.83,3528.33" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="3465.07,1395.84;3148.77,1355.03;2781.45,1906.00;3271.21,2212.10;3648.73,1650.92" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="408.97" ytl="2523.02" xbr="4544.98" ybr="3508.62" rotation="305.26" z_order="0">
+    </box>
+  </image>
+  <image id="126" name="IMG_3287.jpeg" width="4284" height="5712">
+    <box label="seringue_60" source="manual" occluded="0" xtl="210.01" ytl="2698.66" xbr="4597.61" ybr="3747.70" rotation="320.16" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="3842.59,1936.61;3291.61,2446.78;1893.76,3660.98" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="3903.81,1895.80;3567.10,1783.56;3077.35,2201.90;3475.27,2671.25;4036.46,2232.51" z_order="0">
+    </polygon>
+  </image>
+  <image id="127" name="IMG_3288.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1628.47,1212.18;1669.29,2844.71;1669.29,2956.95" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1608.07,1171.37;1404.00,1273.40;1465.22,2916.13;1914.20,2905.90;1842.74,1263.20" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1417.59" ytl="982.64" xbr="2033.85" ybr="5389.69" rotation="356.19" z_order="0">
+    </box>
+  </image>
+  <image id="128" name="IMG_3289.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1730.51,926.49;1720.30,2722.27;1720.30,2814.10" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1699.90,875.47;1465.22,987.71;1465.22,2834.51;1954.98,2824.30;1954.98,997.91" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1393.80" ytl="681.60" xbr="2067.20" ybr="5467.00" z_order="0">
+    </box>
+  </image>
+  <image id="129" name="IMG_3290.jpeg" width="4284" height="5712">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="2638.60,1038.72;2342.71,997.91;1383.59,2508.00;1781.52,2763.08;2740.64,1293.81" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-805.25" ytl="2569.92" xbr="3851.87" ybr="3221.61" rotation="301.60" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2567.18,1079.54;1648.88,2569.22;1567.25,2650.85" z_order="0">
+    </points>
+  </image>
+  <image id="130" name="IMG_3291.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1269.95" ytl="658.87" xbr="2239.46" ybr="5585.13" rotation="49.28" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="3434.46,1548.89;3158.97,1467.26;1761.12,2742.68;2128.44,3130.40;3505.88,1854.99" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="3332.43,1599.90;2006.00,2854.91;1924.37,2936.54" z_order="0">
+    </points>
+  </image>
+  <image id="131" name="IMG_3292.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1010.37" ytl="90.90" xbr="1620.78" ybr="4055.55" rotation="5.44" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1458.80,359.00;1185.11,438.23;1012.25,2382.86;1487.61,2440.48;1725.29,524.66" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1429.99,445.43;1221.12,2339.65;1213.92,2454.88" z_order="0">
+    </points>
+  </image>
+  <image id="132" name="IMG_3293.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="2057.01,1263.20;2046.81,2640.64;2046.81,2763.08" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="2057.01,1222.38;1863.15,1314.21;1863.15,2722.27;2250.88,2722.27;2230.47,1344.82" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1837.24" ytl="1095.00" xbr="2368.48" ybr="5085.08" rotation="358.99" z_order="0">
+    </box>
+  </image>
+  <image id="133" name="IMG_3294.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1077.08" ytl="560.67" xbr="1638.86" ybr="4017.79" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1372.37,841.56;1336.36,2246.01;1321.95,2332.44" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1393.98,762.33;1177.91,827.15;1141.90,2310.84;1494.81,2325.24;1581.24,848.76" z_order="0">
+    </polygon>
+  </image>
+  <image id="134" name="IMG_3295.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1437.19,1403.34;1386.78,2757.38;1386.78,2836.61" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1408.38,1280.90;1206.72,1360.13;1185.11,2750.18;1545.23,2750.18;1631.66,1381.73" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1051.90" ytl="1098.45" xbr="1685.60" ybr="4044.33" rotation="0.42" z_order="0">
+    </box>
+  </image>
+  <image id="135" name="IMG_3296.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="587.32,1295.31;882.61,2851.01;889.81,2923.04" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="551.30,1187.27;313.63,1280.90;659.34,2879.82;1091.48,2800.60;846.60,1216.08" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-820.80" ytl="2136.23" xbr="2414.77" ybr="2861.22" rotation="257.20" z_order="0">
+    </box>
+  </image>
+  <image id="136" name="IMG_3297.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="824.99,906.38;1098.68,2332.44;1105.88,2397.26" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="810.59,819.95;608.92,964.00;918.62,2390.06;1285.94,2325.24;1012.25,899.18" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="825.28" ytl="594.64" xbr="1415.62" ybr="4105.83" rotation="345.60" z_order="0">
+    </box>
+  </image>
+  <image id="137" name="IMG_3298.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1257.13,1072.03;853.80,2815.00;810.59,2930.24" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1271.54,1050.43;1012.30,1064.80;601.72,2829.40;1077.07,2923.04;1473.20,1180.07" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-663.60" ytl="2095.51" xbr="2682.50" ybr="2895.53" rotation="284.21" z_order="0">
+    </box>
+  </image>
+  <image id="138" name="IMG_3299.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="-377.46" ytl="1862.19" xbr="2938.45" ybr="2386.82" rotation="294.80" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1876.54,683.11;1689.27,704.71;1170.71,1799.47;1473.20,1957.90;1991.77,848.76" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1847.73,740.73;1343.56,1835.48;1314.75,1885.90" z_order="0">
+    </points>
+  </image>
+  <image id="139" name="IMG_3300.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="2510.34,1208.88;1502.01,2022.74;1437.19,2080.36" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1009.43" ytl="470.68" xbr="1679.54" ybr="3874.34" rotation="51.63" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="2567.96,1194.47;2380.70,1100.84;1386.78,1914.71;1610.05,2181.19;2596.77,1381.73" z_order="0">
+    </polygon>
+  </image>
+  <image id="140" name="IMG_3301.jpeg" width="3024" height="4032">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1429.99,639.89;1192.31,683.11;983.44,2310.84;1408.40,2390.10;1646.06,755.13" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="919.66" ytl="427.07" xbr="1566.29" ybr="4082.00" rotation="9.12" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1408.38,675.90;1177.91,2310.84;1177.91,2397.26" z_order="0">
+    </points>
+  </image>
+  <image id="141" name="IMG_3302.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1321.95,1028.82;1221.12,1986.73;1221.12,2051.55" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1336.36,978.40;1185.10,1036.00;1084.28,2022.74;1343.56,2058.75;1466.00,1043.22" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-170.51" ytl="2032.59" xbr="2596.58" ybr="2418.28" rotation="276.13" z_order="0">
+    </box>
+  </image>
+  <image id="142" name="IMG_3303.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1456.91" ytl="1170.53" xbr="2022.59" ybr="5123.92" rotation="336.14" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="985.67,1457.06;1526.44,2742.68;1577.46,2793.69" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="985.67,1446.85;853.00,1620.30;1414.20,2885.52;1771.32,2742.68;1210.14,1446.85" z_order="0">
+    </polygon>
+  </image>
+  <image id="143" name="IMG_3304.jpeg" width="3024" height="4032">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="364.04,920.78;198.40,1108.00;1084.28,2375.66;1437.19,2159.59;572.91,884.77" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-627.01" ytl="2158.06" xbr="3479.00" ybr="2730.64" rotation="234.64" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="335.23,935.19;1213.92,2231.61;1278.74,2289.23" z_order="0">
+    </points>
+  </image>
+  <image id="144" name="IMG_3305.jpeg" width="3024" height="4032">
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1350.76,553.46;1091.48,661.50;1149.10,2505.30;1653.26,2498.10;1581.24,668.70" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="987.41" ytl="372.58" xbr="1888.15" ybr="4046.94" rotation="358.08" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1350.76,611.08;1401.18,2433.28;1408.38,2541.31" z_order="0">
+    </points>
+  </image>
+  <image id="145" name="IMG_3306.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1422.79,899.18;1293.15,1900.30;1278.74,1957.92" z_order="0">
+    </points>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1437.19,855.96;1293.15,891.97;1163.50,1907.50;1437.19,1957.92;1581.24,942.39" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1105.30" ytl="708.95" xbr="1521.92" ybr="3374.24" rotation="8.17" z_order="0">
+    </box>
+  </image>
+  <image id="146" name="IMG_3307.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1439.36" ytl="325.65" xbr="2175.06" ybr="5541.61" rotation="4.09" z_order="0">
+    </box>
+    <polygon label="liquide_orange" source="manual" occluded="0" points="1944.78,548.96;1638.68,651.00;1475.42,2671.25;2006.00,2722.27;2179.45,722.42" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1903.96,630.59;1750.91,2661.05;1730.51,2793.69" z_order="0">
+    </points>
+  </image>
+  <image id="147" name="IMG_3308.jpeg" width="4284" height="5712">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1791.73,1528.48;1546.85,1630.51;1506.03,2783.49;1924.37,2803.90;1965.18,1650.92" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1761.12,1620.31;1689.69,2875.32;1669.29,3150.81" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1440.53" ytl="1337.04" xbr="2011.25" ybr="5117.24" rotation="2.81" z_order="0">
+    </box>
+  </image>
+  <image id="148" name="IMG_3309.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="-314.59" ytl="2695.88" xbr="4060.65" ybr="3410.44" rotation="246.28" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1138.71,1252.99;1689.69,2569.22;1812.13,2865.12" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1108.10,1191.77;904.00,1406.00;1434.61,2640.64;1863.15,2456.98;1363.19,1191.77" z_order="0">
+    </polygon>
+  </image>
+  <image id="149" name="IMG_3310.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="928.13" ytl="523.68" xbr="1445.40" ybr="4133.75" rotation="344.81" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="745.77,690.31;601.72,819.95;832.20,1741.85;1206.72,1648.22;954.63,704.71" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="760.17,704.71;1026.66,1727.45;1062.67,1972.33" z_order="0">
+    </points>
+  </image>
+  <image id="150" name="IMG_3311.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="565.71,445.43;954.63,1273.70;1048.27,1468.16" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="558.51,416.62;443.30,567.90;788.98,1331.32;1105.88,1194.47;752.97,445.43" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="946.36" ytl="199.13" xbr="1458.43" ybr="3311.93" rotation="335.12" z_order="0">
+    </box>
+  </image>
+  <image id="151" name="IMG_3312.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1924.37,895.88;1934.57,2263.12;1924.37,2548.81" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1674.32" ytl="621.20" xbr="2276.43" ybr="4620.90" rotation="359.86" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1934.57,844.86;1699.90,926.49;1699.90,2242.71;2148.84,2252.92;2179.45,926.49" z_order="0">
+    </polygon>
+  </image>
+  <image id="152" name="IMG_3313.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="1230.54,1130.55;1679.49,2477.39;1761.12,2763.08" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1210.14,1069.33;995.90,1242.80;1434.61,2508.00;1873.35,2354.95;1465.22,1099.94" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-283.89" ytl="2597.89" xbr="3981.92" ybr="3243.21" rotation="250.93" z_order="0">
+    </box>
+  </image>
+  <image id="153" name="IMG_3314.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1400.03" ytl="996.41" xbr="2045.39" ybr="5115.58" rotation="308.80" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="200.01,1936.61;118.40,2150.90;1097.90,2905.93;1393.80,2579.42;434.69,1834.58" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="220.42,1926.41;1240.75,2712.07;1506.03,2916.13" z_order="0">
+    </points>
+  </image>
+  <image id="154" name="IMG_3315.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1984.57,2454.88;1826.10,2476.50;1422.79,1857.09;1660.46,1684.23;2071.00,2318.04" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1333.89" ytl="1095.19" xbr="1966.04" ybr="2623.97" rotation="324.32" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1991.77,2418.87;1566.83,1763.46;1437.19,1568.99" z_order="0">
+    </points>
+  </image>
+  <image id="155" name="IMG_3316.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1314.75,611.08;1163.50,1626.61;1120.29,1842.68" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1336.36,567.87;1156.30,625.49;1005.05,1532.98;1329.16,1612.21;1480.41,690.31" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-386.96" ytl="1716.78" xbr="2692.82" ybr="2203.57" rotation="278.99" z_order="0">
+    </box>
+  </image>
+  <image id="156" name="IMG_3317.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1357.97,452.63;1177.91,1749.05;1120.29,2044.35" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="905.87" ytl="176.00" xbr="1450.78" ybr="4013.86" rotation="6.95" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1379.57,402.21;1127.49,459.83;969.04,1684.23;1386.78,1734.65;1559.63,539.06" z_order="0">
+    </polygon>
+  </image>
+  <image id="157" name="IMG_3318.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1149.10,906.38;997.85,2310.84;940.23,2598.93" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="717.28" ytl="565.71" xbr="1351.23" ybr="4075.28" rotation="7.59" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1199.51,812.75;918.60,884.80;781.78,2188.40;1249.93,2253.22;1408.38,956.80" z_order="0">
+    </polygon>
+  </image>
+  <image id="158" name="IMG_3319.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="929.00" ytl="865.77" xbr="1633.23" ybr="4730.94" rotation="357.51" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1159.12,1089.74;893.80,1191.80;944.85,2222.31;1404.00,2212.10;1383.59,1212.18" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1118.31,1161.16;1169.32,2242.71;1220.34,2854.91" z_order="0">
+    </points>
+  </image>
+  <image id="159" name="IMG_3320.jpeg" width="4284" height="5712">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1342.78,1038.72;1087.70,1161.16;1108.10,2242.71;1597.86,2242.71;1587.66,1181.57" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1075.97" ytl="833.29" xbr="1791.10" ybr="4814.22" rotation="358.29" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1342.78,1130.55;1363.19,2273.32;1393.80,2905.93" z_order="0">
+    </points>
+  </image>
+  <image id="160" name="IMG_3321.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="-648.36" ytl="1652.31" xbr="2834.64" ybr="2319.51" rotation="264.18" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="961.84,546.26;1019.46,1475.36;1084.28,2195.60" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="961.84,467.04;731.36,567.87;796.18,1446.55;1228.32,1432.15;1185.11,567.87" z_order="0">
+    </polygon>
+  </image>
+  <image id="161" name="IMG_3322.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="1055.47,913.58;1069.87,1720.24;1098.68,2354.05" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1058.00,786.00;838.00,926.00;868.00,1726.00;1268.00,1706.00;1258.00,896.00" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-450.17" ytl="1903.98" xbr="2705.27" ybr="2559.91" rotation="268.59" z_order="0">
+    </box>
+  </image>
+  <image id="162" name="IMG_3323.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="978.00,336.00;688.00,626.00;758.00,1676.00;1288.00,1706.00;1288.00,616.00" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="997.85,603.88;1012.25,1713.04;1033.86,2490.89" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="652.14" ytl="215.00" xbr="1487.60" ybr="4032.00" z_order="0">
+    </box>
+  </image>
+  <image id="163" name="IMG_3324.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1578.00,316.00;1168.00,556.00;1038.00,1846.00;1648.00,1966.00;1878.00,676.00" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="832.24" ytl="82.22" xbr="1779.55" ybr="4072.72" rotation="8.44" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1528.00,646.00;1398.00,1906.00;1328.00,2726.00" z_order="0">
+    </points>
+  </image>
+  <image id="164" name="IMG_3325.jpeg" width="3024" height="4032">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1688.00,1056.00;1458.00,1106.00;1368.00,1856.00;1768.00,1916.00;1868.00,1176.00" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1217.28" ytl="860.82" xbr="1847.14" ybr="3656.96" rotation="9.42" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1667.67,1172.87;1552.43,1907.50;1480.41,2462.09" z_order="0">
+    </points>
+  </image>
+  <image id="165" name="IMG_3326.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="936.75" ytl="845.69" xbr="1439.29" ybr="3930.90" rotation="334.25" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="568.00,1166.00;888.00,1806.00;1128.00,2336.00" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="538.00,1066.00;428.00,1256.00;748.00,1916.00;1088.00,1736.00;758.00,1116.00" z_order="0">
+    </polygon>
+  </image>
+  <image id="166" name="IMG_3327.jpeg" width="4284" height="5712">
+    <box label="seringue_20" source="manual" occluded="0" xtl="-289.85" ytl="2120.00" xbr="3710.17" ybr="2864.65" rotation="269.27" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1613.02,650.30;1330.28,805.80;1358.56,1795.39;1867.49,1781.25;1839.20,819.90" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1598.88,763.39;1598.88,1767.11;1655.43,2572.92" z_order="0">
+    </points>
+  </image>
+  <image id="167" name="IMG_3328.jpeg" width="4284" height="5712">
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1033.41,848.21;849.63,1102.68;1160.64,1950.89;1598.88,1781.25;1287.87,890.63" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1335.51" ytl="639.87" xbr="1993.51" ybr="4534.25" rotation="339.43" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1036.68,916.28;1352.98,1824.38;1608.07,2548.81" z_order="0">
+    </points>
+  </image>
+  <image id="168" name="IMG_3329.jpeg" width="3024" height="4032">
+    <points label="points_volume" source="manual" occluded="0" points="147.97,978.40;731.36,1648.22;1192.31,2260.42" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="68.00,876.00;8.00,1156.00;568.00,1796.00;958.00,1546.00;348.00,876.00" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="943.65" ytl="372.92" xbr="1549.86" ybr="4194.60" rotation="319.41" z_order="0">
+    </box>
+  </image>
+  <image id="169" name="IMG_3330.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1273.02" ytl="513.79" xbr="1974.07" ybr="4407.30" rotation="325.83" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="668.00,1076.00;1158.00,1826.00;1618.00,2496.00" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="578.00,976.00;448.00,1236.00;968.00,2006.00;1368.00,1726.00;888.00,976.00" z_order="0">
+    </polygon>
+  </image>
+  <image id="170" name="IMG_3331.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1273.52" ytl="587.78" xbr="1899.87" ybr="3535.14" rotation="343.82" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1128.00,706.00;988.00,866.00;1188.00,1426.00;1508.00,1326.00;1318.00,756.00" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1149.10,783.94;1336.36,1338.52;1494.81,1871.49" z_order="0">
+    </points>
+  </image>
+  <image id="171" name="IMG_3332.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1058.74" ytl="703.85" xbr="1552.69" ybr="3298.32" rotation="351.43" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1078.00,786.00;958.00,866.00;1018.00,1376.00;1338.00,1316.00;1238.00,776.00" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1098.68,791.14;1170.71,1273.70;1206.72,1756.26" z_order="0">
+    </points>
+  </image>
+  <image id="172" name="IMG_3333.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="298.00" ytl="16.00" xbr="1418.00" ybr="3996.00" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="724.16,6.09;796.18,1108.04;788.98,2224.41" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="738.00,6.00;428.00,166.00;468.00,1246.00;1138.00,1216.00;1028.00,86.00" z_order="0">
+    </polygon>
+  </image>
+  <image id="173" name="IMG_3334.jpeg" width="3024" height="4032">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1222.28" ytl="505.83" xbr="1668.04" ybr="3353.82" rotation="349.67" z_order="0">
+    </box>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1186.91,615.36;1045.44,742.69;1165.69,1379.32;1512.30,1322.73;1384.98,671.95" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1221.12,668.70;1321.95,1324.12;1408.38,1864.29" z_order="0">
+    </points>
+  </image>
+  <image id="174" name="IMG_3335.jpeg" width="3024" height="4032">
+    <polygon label="seringue_20" source="manual" occluded="0" points="1392.05,671.95;1816.47,700.24;1653.80,3211.40;1172.80,3176.00;1257.70,2143.30" z_order="0">
+    </polygon>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="1590.11,763.91;1448.64,841.72;1384.98,1400.54;1682.07,1428.83;1717.44,848.79" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1590.11,813.42;1554.75,1393.47;1512.30,1888.62" z_order="0">
+    </points>
+  </image>
+  <image id="175" name="IMG_3336.jpeg" width="4284" height="5712">
+    <polygon label="seringue_20" source="manual" occluded="0" points="2652.00,766.00;972.00,4446.00;1712.00,4856.00;3272.00,1036.00" z_order="0">
+    </polygon>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2852.00,1046.00;2532.00,1106.00;2142.00,2036.00;2622.00,2246.00;3022.00,1276.00" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="2812.06,1161.16;2403.93,2089.66;2087.62,2854.91" z_order="0">
+    </points>
+  </image>
+  <image id="176" name="IMG_3337.jpeg" width="4284" height="5712">
+    <points label="points_volume" source="manual" occluded="0" points="2873.28,824.45;2373.32,2089.66;1965.18,3058.98" z_order="0">
+    </points>
+    <polygon label="liquide_marron" source="manual" occluded="0" points="2942.00,676.00;2572.00,756.00;2072.00,2006.00;2652.00,2246.00;3172.00,946.00" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="1708.38" ytl="320.22" xbr="2593.27" ybr="5415.59" rotation="21.72" z_order="0">
+    </box>
+  </image>
+  <image id="178" name="frame10ML_1038_crop0.jpg" width="129" height="476">
+    <box label="seringue_10" source="manual" occluded="0" xtl="21.40" ytl="15.56" xbr="115.16" ybr="466.20" rotation="359.38" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="72.30,30.46;71.45,113.79;72.30,251.54" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="73.15,24.51;42.54,36.42;41.69,116.34;101.21,112.09;99.51,29.61" z_order="0">
+    </polygon>
+  </image>
+  <image id="182" name="frame10ML_1049_crop0.jpg" width="109" height="443">
+    <points label="points_volume" source="manual" occluded="0" points="60.18,43.80;59.39,118.18;59.39,240.84" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="60.33,35.38;31.58,43.93;33.13,123.21;85.20,121.65;82.09,42.38" z_order="0">
+    </polygon>
+    <box label="seringue_10" source="manual" occluded="0" xtl="24.95" ytl="11.89" xbr="93.82" ybr="440.85" rotation="359.05" z_order="0">
+    </box>
+  </image>
+  <image id="183" name="frame10ML_1052_crop0.jpg" width="103" height="435">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="56.00,40.40;29.74,52.25;29.74,126.28;83.92,126.28;82.40,50.73" z_order="0">
+    </polygon>
+    <box label="seringue_10" source="manual" occluded="0" xtl="15.24" ytl="20.20" xbr="93.08" ybr="434.60" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="58.61,47.66;56.28,119.92;57.06,241.92" z_order="0">
+    </points>
+  </image>
+  <image id="184" name="frame10ML_1055_crop0.jpg" width="103" height="436">
+    <box label="seringue_10" source="manual" occluded="0" xtl="11.13" ytl="16.20" xbr="96.02" ybr="429.70" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="59.00,43.40;34.29,53.57;31.23,127.76;83.25,127.00;83.25,49.74" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="60.97,47.34;58.64,122.89;58.64,241.27" z_order="0">
+    </points>
+  </image>
+  <image id="185" name="frame10ML_1063_crop0.jpg" width="101" height="427">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="54.38,45.23;31.50,52.09;29.97,120.74;75.74,120.74;76.50,54.38" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="53.62,47.51;52.09,119.21;52.09,235.15" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="13.41" ytl="19.10" xbr="86.82" ybr="425.88" z_order="0">
+    </box>
+  </image>
+  <image id="186" name="frame10ML_1065_crop0.jpg" width="106" height="430">
+    <box label="seringue_10" source="manual" occluded="0" xtl="12.02" ytl="15.40" xbr="89.61" ybr="424.51" rotation="0.22" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="58.11,43.67;35.07,51.35;33.53,122.79;78.08,122.79;78.85,49.05" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="56.58,50.58;56.58,122.79;56.58,238.00" z_order="0">
+    </points>
+  </image>
+  <image id="187" name="frame10ML_1067_crop0.jpg" width="100" height="431">
+    <points label="points_volume" source="manual" occluded="0" points="56.62,48.00;56.62,118.06;55.08,236.62" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="12.95" ytl="19.31" xbr="89.32" ybr="423.84" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="54.54,37.45;31.10,49.55;31.10,122.14;79.49,120.63;79.49,48.04" z_order="0">
+    </polygon>
+  </image>
+  <image id="188" name="frame10ML_1069_crop0.jpg" width="103" height="429">
+    <points label="points_volume" source="manual" occluded="0" points="57.91,47.83;60.17,119.33;62.43,235.23" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="16.52" ytl="16.97" xbr="88.77" ybr="421.13" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="58.66,36.54;35.33,47.83;31.57,123.84;83.50,123.84;80.49,47.07" z_order="0">
+    </polygon>
+  </image>
+  <image id="189" name="frame10ML_1080_crop0.jpg" width="101" height="423">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="34.58,30.05;13.06,46.38;19.00,118.36;66.49,113.17;62.04,38.96" z_order="0">
+    </polygon>
+    <box label="seringue_10" source="manual" occluded="0" xtl="11.57" ytl="9.01" xbr="81.46" ybr="411.49" rotation="354.51" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="34.58,44.15;43.49,114.65;55.36,233.39" z_order="0">
+    </points>
+  </image>
+  <image id="190" name="frame10ML_1081_crop0.jpg" width="100" height="426">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="32.79,26.89;10.37,46.32;21.58,120.31;69.41,115.83;58.95,35.86" z_order="0">
+    </polygon>
+    <box label="seringue_10" source="manual" occluded="0" xtl="12.89" ytl="6.11" xbr="81.28" ybr="414.98" rotation="352.63" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="38.03,41.84;45.50,116.57;61.19,231.67" z_order="0">
+    </points>
+  </image>
+  <image id="191" name="frame10ML_1084_crop0.jpg" width="97" height="450">
+    <points label="points_volume" source="manual" occluded="0" points="28.47,60.14;40.53,133.29;57.41,253.06" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="26.94,52.10;4.36,64.96;13.28,131.68;63.04,124.45;54.19,53.71" z_order="0">
+    </polygon>
+    <box label="seringue_10" source="manual" occluded="0" xtl="9.72" ytl="21.69" xbr="79.41" ybr="439.87" rotation="351.79" z_order="0">
+    </box>
+  </image>
+  <image id="192" name="frame10ML_1086_crop0.jpg" width="94" height="450">
+    <box label="seringue_10" source="manual" occluded="0" xtl="-161.54" ytl="195.51" xbr="251.97" ybr="264.23" rotation="261.50" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="31.18,62.37;41.45,136.58;58.82,256.58" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="27.43,52.91;0.00,63.57;0.00,71.40;13.76,137.31;61.99,128.47;52.34,53.71" z_order="0">
+    </polygon>
+  </image>
+  <image id="193" name="frame10ML_1092_crop0.jpg" width="98" height="452">
+    <box label="seringue_10" source="manual" occluded="0" xtl="8.83" ytl="14.62" xbr="85.04" ybr="439.69" rotation="350.91" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="32.55,49.91;5.90,61.21;16.40,133.07;65.65,125.80;55.96,50.72" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="32.55,62.02;43.85,137.11;61.62,258.22" z_order="0">
+    </points>
+  </image>
+  <image id="194" name="frame10ML_1094_crop0.jpg" width="98" height="454">
+    <points label="points_volume" source="manual" occluded="0" points="34.67,63.74;44.22,136.22;59.36,261.27" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="9.63" ytl="17.58" xbr="82.64" ybr="443.08" rotation="353.04" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="36.57,51.73;9.00,62.30;17.10,134.50;69.01,129.59;61.71,54.98" z_order="0">
+    </polygon>
+  </image>
+  <image id="195" name="frame10ML_1096_crop0.jpg" width="100" height="464">
+    <points label="points_volume" source="manual" occluded="0" points="39.39,65.93;45.09,140.82;52.42,266.99" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="-173.15" ytl="196.38" xbr="263.51" ybr="272.59" rotation="263.46" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="38.89,53.73;14.00,61.20;19.00,138.27;70.39,134.95;63.76,56.21" z_order="0">
+    </polygon>
+  </image>
+  <image id="196" name="frame10ML_1099_crop0.jpg" width="102" height="456">
+    <box label="seringue_10" source="manual" occluded="0" xtl="7.76" ytl="17.60" xbr="85.44" ybr="454.40" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="49.90,47.95;21.40,59.35;23.84,135.11;78.41,135.92;75.16,55.28" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="46.24,64.80;50.24,136.00;54.96,268.80" z_order="0">
+    </points>
+  </image>
+  <image id="197" name="frame10ML_1100_crop0.jpg" width="106" height="456">
+    <box label="seringue_10" source="manual" occluded="0" xtl="6.56" ytl="19.20" xbr="89.84" ybr="455.20" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="54.56,32.80;28.96,56.00;28.96,135.20;83.44,135.20;81.76,55.20" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="55.20,62.40;56.80,133.60;56.00,271.20" z_order="0">
+    </points>
+  </image>
+  <image id="198" name="frame10ML_1103_crop0.jpg" width="105" height="474">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="68.90,48.00;43.77,56.58;34.63,137.24;88.68,139.74;96.16,56.58" z_order="0">
+    </polygon>
+    <box label="seringue_10" source="manual" occluded="0" xtl="8.41" ytl="12.78" xbr="94.34" ybr="460.99" rotation="5.19" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="70.43,67.55;62.81,150.52;52.64,279.22" z_order="0">
+    </points>
+  </image>
+  <image id="201" name="frame20ML2_0772_crop0.jpg" width="199" height="653">
+    <box label="seringue_20" source="manual" occluded="0" xtl="12.04" ytl="1.89" xbr="172.46" ybr="660.57" rotation="351.77" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="50.87,33.57;10.77,67.94;55.45,349.76;137.94,331.43;94.40,51.90" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="55.45,58.77;95.55,339.45;95.55,339.45" z_order="0">
+    </points>
+  </image>
+  <image id="202" name="frame20ML2_0773_crop0.jpg" width="197" height="636">
+    <points label="points_volume" source="manual" occluded="0" points="48.63,54.31;72.49,329.24;102.03,322.43" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="7.58" ytl="0.19" xbr="163.93" ybr="645.75" rotation="350.77" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="45.22,40.68;6.59,62.26;48.63,336.06;131.56,321.29;88.39,53.17" z_order="0">
+    </polygon>
+  </image>
+  <image id="203" name="frame20ML2_0774_crop0.jpg" width="187" height="642">
+    <box label="seringue_20" source="manual" occluded="0" xtl="1.36" ytl="15.18" xbr="159.70" ybr="650.99" rotation="351.42" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="38.56,54.84;3.01,78.92;39.70,344.98;122.27,331.22;79.84,61.72" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="43.14,68.60;63.79,339.25;92.46,334.66" z_order="0">
+    </points>
+  </image>
+  <image id="207" name="frame20ML2_0789_crop0.jpg" width="163" height="551">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="48.23,35.09;20.20,62.15;37.60,301.89;111.07,296.09;86.90,54.42" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-199.84" ytl="214.20" xbr="343.77" ybr="352.10" rotation="264.81" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="53.08,57.41;61.93,293.63;81.62,291.66" z_order="0">
+    </points>
+  </image>
+  <image id="208" name="frame20ML2_0792_crop0.jpg" width="160" height="534">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="55.80,47.50;20.50,64.67;38.63,288.83;106.35,283.11;85.37,59.90" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-193.90" ytl="210.36" xbr="332.75" ybr="348.59" rotation="263.90" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="53.89,60.85;60.57,285.97;85.37,283.11" z_order="0">
+    </points>
+  </image>
+  <image id="209" name="frame20ML2_0796_crop0.jpg" width="150" height="503">
+    <points label="points_volume" source="manual" occluded="0" points="52.18,45.17;59.37,266.20;83.63,263.51" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="52.18,33.49;21.63,49.66;36.01,268.00;102.50,262.61;85.42,46.07" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-177.88" ytl="192.01" xbr="319.11" ybr="320.77" rotation="265.91" z_order="0">
+    </box>
+  </image>
+  <image id="210" name="frame20ML2_0800_crop0.jpg" width="152" height="495">
+    <points label="points_volume" source="manual" occluded="0" points="53.52,48.05;71.76,268.63;71.76,268.63" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="-175.17" ytl="191.02" xbr="316.52" ybr="319.30" rotation="264.52" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="50.04,27.21;22.26,52.39;42.23,284.26;105.62,280.78;84.78,48.92" z_order="0">
+    </polygon>
+  </image>
+  <image id="211" name="frame20ML2_0801_crop0.jpg" width="152" height="496">
+    <points label="points_volume" source="manual" occluded="0" points="53.55,48.59;63.29,268.31;85.44,265.66" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="50.00,35.30;20.76,53.90;41.14,268.31;102.28,264.77;84.56,49.47" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="3.62" ytl="7.11" xbr="138.92" ybr="500.28" rotation="355.44" z_order="0">
+    </box>
+  </image>
+  <image id="212" name="frame20ML2_0804_crop0.jpg" width="150" height="498">
+    <points label="points_volume" source="manual" occluded="0" points="52.34,44.39;72.43,264.56;72.43,264.56" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="48.84,26.04;20.89,47.88;36.61,268.93;103.89,265.43;79.42,44.39" z_order="0">
+    </polygon>
+    <box label="seringue_20" source="manual" occluded="0" xtl="4.66" ytl="6.18" xbr="137.53" ybr="501.61" rotation="355.38" z_order="0">
+    </box>
+  </image>
+  <image id="213" name="frame20ML2_0810_crop0.jpg" width="152" height="523">
+    <points label="points_volume" source="manual" occluded="0" points="41.10,46.05;57.91,264.66;79.40,261.86" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="6.75" ytl="5.17" xbr="130.30" ybr="527.34" rotation="354.22" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="41.10,35.77;14.00,49.79;36.43,267.46;99.02,260.92;71.93,40.44" z_order="0">
+    </polygon>
+  </image>
+  <image id="214" name="frame20ML2_0811_crop0.jpg" width="154" height="526">
+    <box label="seringue_20" source="manual" occluded="0" xtl="-193.03" ytl="202.06" xbr="332.51" ybr="326.60" rotation="264.81" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="47.51,46.87;70.58,261.88;71.51,261.88" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="41.98,21.95;17.06,51.48;38.28,268.34;101.04,261.88;76.12,42.25" z_order="0">
+    </polygon>
+  </image>
+  <image id="215" name="frame20ML2_0812_crop0.jpg" width="155" height="533">
+    <box label="seringue_20" source="manual" occluded="0" xtl="7.73" ytl="8.25" xbr="134.13" ybr="540.42" rotation="352.45" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="44.33,39.38;14.82,56.52;38.62,267.89;99.55,262.17;74.80,47.95" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="43.38,51.76;57.66,265.03;74.80,264.08" z_order="0">
+    </points>
+  </image>
+  <image id="216" name="frame20ML2_0816_crop0.jpg" width="151" height="552">
+    <box label="seringue_20" source="manual" occluded="0" xtl="11.28" ytl="3.28" xbr="132.83" ybr="559.90" rotation="352.77" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="42.12,47.15;56.91,264.08;76.63,261.12" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="41.22,29.79;12.16,53.03;37.34,270.93;99.32,264.15;72.21,45.28" z_order="0">
+    </polygon>
+  </image>
+  <image id="217" name="frame20ML2_0817_crop0.jpg" width="150" height="560">
+    <points label="points_volume" source="manual" occluded="0" points="39.72,48.95;71.16,265.09;71.16,265.09" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="17.27" ytl="5.94" xbr="129.74" ybr="569.69" rotation="351.94" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="35.79,31.27;9.26,56.81;35.79,276.88;99.65,266.08;75.09,47.97" z_order="0">
+    </polygon>
+  </image>
+  <image id="218" name="frame20ML2_0822_crop0.jpg" width="158" height="614">
+    <box label="seringue_20" source="manual" occluded="0" xtl="-212.57" ytl="264.50" xbr="391.11" ybr="368.97" rotation="261.47" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="44.64,38.50;14.48,65.43;41.41,286.25;104.96,274.40;78.03,53.58" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="45.75,56.82;63.29,270.70;83.04,267.41" z_order="0">
+    </points>
+  </image>
+  <image id="219" name="frame20ML2_0823_crop0.jpg" width="158" height="618">
+    <box label="seringue_20" source="manual" occluded="0" xtl="-218.44" ytl="264.12" xbr="398.22" ybr="367.00" rotation="261.96" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="45.49,52.77;62.05,265.83;86.33,263.62" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="45.49,40.63;14.58,60.50;42.17,266.94;100.68,261.42;75.29,46.15" z_order="0">
+    </polygon>
+  </image>
+  <image id="220" name="frame20ML2_0827_crop0.jpg" width="149" height="650">
+    <box label="seringue_20" source="manual" occluded="0" xtl="-229.32" ytl="268.63" xbr="401.17" ybr="371.85" rotation="262.24" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="35.21,53.34;68.28,280.27;68.28,281.41" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="35.15,41.54;3.80,61.28;35.15,276.08;99.01,267.95;67.66,48.50" z_order="0">
+    </polygon>
+  </image>
+  <image id="221" name="frame20ML2_0830_crop0.jpg" width="143" height="645">
+    <points label="points_volume" source="manual" occluded="0" points="27.85,51.12;50.89,270.03;70.48,265.42" z_order="0">
+    </points>
+    <box label="seringue_20" source="manual" occluded="0" xtl="7.82" ytl="10.00" xbr="132.64" ybr="632.66" rotation="353.71" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="25.54,43.06;0.00,60.09;0.00,75.34;30.15,273.49;94.67,261.97;61.26,49.97" z_order="0">
+    </polygon>
+  </image>
+  <image id="222" name="frame20ML2_0831_crop0.jpg" width="144" height="638">
+    <box label="seringue_20" source="manual" occluded="0" xtl="-236.25" ytl="255.84" xbr="387.95" ybr="376.38" rotation="262.00" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="26.01,37.41;0.00,57.14;0.00,102.29;29.43,268.76;92.11,259.64;59.06,46.53" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="29.71,51.20;62.08,272.66;62.08,272.66" z_order="0">
+    </points>
+  </image>
+  <image id="223" name="frame20ML2_0834_crop0.jpg" width="139" height="648">
+    <box label="seringue_20" source="manual" occluded="0" xtl="16.34" ytl="10.89" xbr="133.27" ybr="635.76" rotation="350.97" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="14.03,44.94;-0.00,67.84;0.00,125.77;26.88,277.60;88.23,263.71;50.03,55.36" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="27.60,55.75;61.38,271.71;61.38,272.93" z_order="0">
+    </points>
+  </image>
+  <image id="225" name="frame60ML_0117_crop0.jpg" width="663" height="680">
+    <points label="points_volume" source="manual" occluded="0" points="62.33,53.87;167.74,188.02;407.30,477.09" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="178.31" ytl="-65.93" xbr="444.29" ybr="841.63" rotation="319.19" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="49.87,52.06;12.22,117.65;114.25,243.98;232.08,151.66;131.26,27.77" z_order="0">
+    </polygon>
+  </image>
+  <image id="226" name="frame60ML_0119_crop0.jpg" width="682" height="650">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="46.76,45.02;10.77,110.04;111.78,230.80;225.57,134.43;121.07,14.83" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="199.26" ytl="-85.08" xbr="446.29" ybr="813.79" rotation="317.93" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="59.97,51.57;169.88,176.75;424.83,454.59" z_order="0">
+    </points>
+  </image>
+  <image id="227" name="frame60ML_0124_crop0.jpg" width="712" height="625">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="43.03,53.97;14.01,126.54;117.83,231.49;220.55,127.66;114.49,18.25" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="210.26" ytl="-90.13" xbr="476.78" ybr="800.89" rotation="316.08" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="57.95,53.26;169.51,172.16;417.59,426.10" z_order="0">
+    </points>
+  </image>
+  <image id="228" name="frame60ML_0125_crop0.jpg" width="718" height="606">
+    <box label="seringue_60" source="manual" occluded="0" xtl="220.09" ytl="-106.78" xbr="481.89" ybr="791.17" rotation="315.43" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="47.89,43.13;16.50,113.49;121.50,221.74;221.09,117.82;119.34,13.90" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="51.50,45.24;166.78,160.52;421.55,409.59" z_order="0">
+    </points>
+  </image>
+  <image id="229" name="frame60ML_0132_crop0.jpg" width="793" height="551">
+    <points label="points_volume" source="manual" occluded="0" points="38.65,39.17;157.71,142.70;446.29,354.93" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="19.71,43.63;0.00,102.75;0.00,113.98;115.18,209.96;206.72,96.78;89.59,8.19" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="246.08" ytl="-153.11" xbr="509.75" ybr="782.41" rotation="307.44" z_order="0">
+    </box>
+  </image>
+  <image id="230" name="frame60ML_0133_crop0.jpg" width="809" height="545">
+    <box label="seringue_60" source="manual" occluded="0" xtl="257.73" ytl="-167.18" xbr="526.90" ybr="776.14" rotation="307.92" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="33.75,48.06;163.23,143.47;454.32,352.78" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="20.12,43.20;0.00,113.15;0.00,114.52;120.40,209.70;210.90,87.00;89.24,4.26" z_order="0">
+    </polygon>
+  </image>
+  <image id="231" name="frame60ML_0135_crop0.jpg" width="841" height="531">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-60.96" ytl="163.85" xbr="880.64" ybr="424.21" rotation="217.43" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="47.73,38.93;179.04,137.05;476.29,344.84" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="31.07,40.76;10.51,110.25;134.82,209.11;219.98,86.76;102.52,3.56" z_order="0">
+    </polygon>
+  </image>
+  <image id="232" name="frame60ML_0136_crop0.jpg" width="856" height="529">
+    <box label="seringue_60" source="manual" occluded="0" xtl="281.67" ytl="-179.94" xbr="545.25" ybr="775.60" rotation="304.88" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="46.05,49.74;180.55,146.38;475.45,352.61" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="36.09,46.75;21.15,119.48;141.70,211.14;226.38,90.59;105.83,4.91" z_order="0">
+    </polygon>
+  </image>
+  <image id="233" name="frame60ML_0139_crop0.jpg" width="894" height="522">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="33.00,43.22;20.24,119.82;164.92,223.37;248.62,97.12;102.51,9.17" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-50.73" ytl="171.16" xbr="929.71" ybr="427.63" rotation="213.48" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="52.86,47.47;183.36,129.74;481.25,319.82" z_order="0">
+    </points>
+  </image>
+  <image id="234" name="frame60ML_0145_crop0.jpg" width="978" height="519">
+    <points label="points_volume" source="manual" occluded="0" points="78.85,60.52;231.17,142.32;564.01,311.56" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="61.70,73.31;54.87,149.58;191.46,225.84;263.17,93.80;123.17,23.23" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-19.60" ytl="167.08" xbr="1004.26" ybr="422.08" rotation="207.79" z_order="0">
+    </box>
+  </image>
+  <image id="235" name="frame60ML_0147_crop0.jpg" width="1007" height="531">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="67.67,63.21;62.98,144.08;218.86,227.30;289.18,93.69;128.61,15.16" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="86.42,67.90;248.16,151.11;588.04,332.78" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="381.83" ytl="-225.31" xbr="630.90" ybr="827.71" rotation="297.58" z_order="0">
+    </box>
+  </image>
+  <image id="236" name="frame60ML_0151_crop0.jpg" width="1004" height="550">
+    <points label="points_volume" source="manual" occluded="0" points="75.06,72.72;248.00,155.69;595.06,333.31" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="65.71,73.89;51.69,147.51;216.45,233.98;290.07,97.26;122.97,17.80" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-34.75" ytl="176.65" xbr="1041.70" ybr="422.86" rotation="206.82" z_order="0">
+    </box>
+  </image>
+  <image id="237" name="frame60ML_0153_crop0.jpg" width="1016" height="556">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="61.82,75.65;53.54,152.51;219.09,240.02;285.31,102.85;125.67,15.34" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="378.00" ytl="-244.12" xbr="637.82" ybr="844.66" rotation="295.13" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="80.70,65.59;258.99,153.23;615.56,328.49" z_order="0">
+    </points>
+  </image>
+  <image id="238" name="frame60ML_0160_crop0.jpg" width="1044" height="546">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="63.51,76.02;55.00,156.22;226.33,235.20;301.66,95.46;127.91,15.27" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="396.61" ytl="-277.70" xbr="655.21" ybr="831.83" rotation="296.75" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="83.12,64.43;284.91,160.87;641.00,322.60" z_order="0">
+    </points>
+  </image>
+  <image id="239" name="frame60ML_0162_crop0.jpg" width="1048" height="541">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-34.99" ytl="147.86" xbr="1081.21" ybr="409.58" rotation="204.45" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="78.34,74.68;269.84,160.07;641.86,327.17" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="62.49,78.34;53.95,152.75;229.59,234.47;304.00,95.42;124.69,17.36" z_order="0">
+    </polygon>
+  </image>
+  <image id="240" name="frame60ML_0163_crop0.jpg" width="1050" height="537">
+    <points label="points_volume" source="manual" occluded="0" points="78.54,80.86;264.29,159.07;643.13,333.83" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="64.14,61.22;43.70,154.60;245.09,240.71;315.13,94.78;121.05,11.60" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="394.70" ytl="-273.62" xbr="650.35" ybr="840.74" rotation="293.47" z_order="0">
+    </box>
+  </image>
+  <image id="241" name="frame60ML_0165_crop0.jpg" width="1049" height="536">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="57.02,77.41;50.92,156.77;227.95,236.13;303.65,99.39;125.39,17.59" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="81.44,81.08;269.46,160.43;641.84,331.36" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="392.18" ytl="-272.17" xbr="648.10" ybr="842.15" rotation="294.10" z_order="0">
+    </box>
+  </image>
+  <image id="242" name="frame60ML_0166_crop0.jpg" width="1051" height="529">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="49.34,67.85;46.85,164.76;240.67,245.51;306.52,100.15;123.88,16.91" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="77.93,83.93;272.43,160.99;646.74,334.69" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="392.68" ytl="-266.11" xbr="646.64" ybr="849.74" rotation="292.26" z_order="0">
+    </box>
+  </image>
+  <image id="243" name="frame60ML_1033_crop0.jpg" width="279" height="910">
+    <box label="seringue_60" source="manual" occluded="0" xtl="43.81" ytl="46.47" xbr="257.23" ybr="895.55" rotation="23.49" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="270.18,68.28;240.62,210.51;140.87,496.83" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="277.56,70.12;231.38,70.13;168.58,217.90;242.47,208.66;277.56,247.46;279.00,155.60;279.00,116.06" z_order="0">
+    </polygon>
+  </image>
+  <image id="244" name="frame60ML_1040_crop0.jpg" width="276" height="907">
+    <points label="points_volume" source="manual" occluded="0" points="250.85,68.95;221.39,212.56;151.43,501.61" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="265.58,46.86;201.14,61.59;142.23,216.24;221.39,207.03;267.42,247.54;276.00,94.82;276.00,81.59" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="39.45" ytl="33.69" xbr="260.16" ybr="906.70" rotation="18.96" z_order="0">
+    </box>
+  </image>
+  <image id="245" name="frame60ML_1043_crop0.jpg" width="269" height="905">
+    <box label="seringue_60" source="manual" occluded="0" xtl="42.52" ytl="28.19" xbr="259.30" ybr="903.89" rotation="17.98" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="255.91,68.39;213.88,205.80;123.35,498.40" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="252.68,53.84;196.10,60.30;142.75,194.48;267.23,225.20;269.00,187.98;269.00,81.46" z_order="0">
+    </polygon>
+  </image>
+  <image id="246" name="frame60ML_1047_crop0.jpg" width="275" height="912">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="246.40,37.02;177.90,55.53;133.47,209.19;209.37,199.93;261.21,236.95;275.00,107.29;275.00,59.27" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="237.14,61.09;207.52,205.48;163.09,512.79" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="-285.96" ytl="352.73" xbr="595.00" ybr="580.54" rotation="286.90" z_order="0">
+    </box>
+  </image>
+  <image id="247" name="frame60ML_1049_crop0.jpg" width="271" height="915">
+    <box label="seringue_60" source="manual" occluded="0" xtl="-294.21" ytl="353.92" xbr="591.35" ybr="581.87" rotation="284.24" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="235.36,64.23;202.67,201.52;125.85,510.44" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="233.44,39.91;168.44,64.06;127.58,212.64;205.58,199.64;257.59,238.65;271.00,91.14;271.00,73.89" z_order="0">
+    </polygon>
+  </image>
+  <image id="248" name="frame60ML_1050_crop0.jpg" width="270" height="919">
+    <box label="seringue_60" source="manual" occluded="0" xtl="40.07" ytl="34.59" xbr="271.04" ybr="918.27" rotation="14.96" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="241.15,59.59;165.63,71.08;132.80,200.76;259.21,231.95;270.00,204.14;270.00,89.22" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="236.22,69.44;208.32,210.61;127.88,519.24" z_order="0">
+    </points>
+  </image>
+  <image id="249" name="frame60ML_1051_crop0.jpg" width="270" height="919">
+    <points label="points_volume" source="manual" occluded="0" points="232.44,68.09;213.79,215.47;165.28,519.53" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="2.99" ytl="36.38" xbr="270.00" ybr="918.74" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="234.31,49.44;163.42,60.63;127.98,217.33;211.92,209.87;256.69,241.58;270.00,111.46;270.00,74.93" z_order="0">
+    </polygon>
+  </image>
+  <image id="250" name="frame60ML_1052_crop0.jpg" width="270" height="921">
+    <points label="points_volume" source="manual" occluded="0" points="230.83,66.32;215.88,214.01;167.27,522.48" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="0.88" ytl="36.41" xbr="270.00" ybr="920.69" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="228.97,53.23;163.53,58.84;128.01,217.75;210.27,204.66;251.40,243.92;270.00,93.43;270.00,76.42" z_order="0">
+    </polygon>
+  </image>
+  <image id="251" name="frame60ML_1053_crop0.jpg" width="269" height="922">
+    <points label="points_volume" source="manual" occluded="0" points="222.66,65.24;197.49,210.63;141.57,516.80" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1.04" ytl="36.12" xbr="269.00" ybr="906.63" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="224.08,49.11;159.77,58.42;119.27,220.40;198.96,206.54;252.01,242.92;269.00,96.64;269.00,73.73" z_order="0">
+    </polygon>
+  </image>
+  <image id="252" name="frame60ML_1057_crop0.jpg" width="269" height="926">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="213.61,45.06;148.37,60.29;111.40,227.75;187.52,199.48;239.71,240.80;265.81,73.34" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="209.26,60.29;187.52,206.00;139.67,521.35" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="0.00" ytl="29.84" xbr="265.81" ybr="917.17" z_order="0">
+    </box>
+  </image>
+  <image id="253" name="frame60ML_1065_crop0.jpg" width="267" height="954">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="191.27,38.12;124.32,69.92;105.91,232.27;177.90,213.90;238.13,250.68;246.50,71.60" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="191.27,59.88;176.20,217.21;131.01,550.27" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="3.81" ytl="24.74" xbr="246.50" ybr="953.63" z_order="0">
+    </box>
+  </image>
+  <image id="254" name="frame60ML_1073_crop0.jpg" width="271" height="988">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="181.44,44.68;112.11,65.48;94.77,240.55;167.57,214.55;231.71,254.41;245.57,75.88" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="179.71,62.01;171.04,226.68;141.57,575.08" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1.17" ytl="20.41" xbr="249.04" ybr="982.41" z_order="0">
+    </box>
+  </image>
+  <image id="255" name="frame60ML_1074_crop0.jpg" width="277" height="995">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="184.77,33.60;114.94,66.76;97.49,243.07;169.06,213.40;233.65,257.04;244.12,68.51" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="3.22" ytl="23.12" xbr="252.85" ybr="995.00" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="183.02,63.27;174.29,229.11;144.62,583.47" z_order="0">
+    </points>
+  </image>
+  <image id="256" name="frame60ML_1075_crop0.jpg" width="275" height="999">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="183.84,31.89;106.73,70.45;92.71,250.97;166.32,215.92;232.92,259.73;245.18,77.46" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1.57" ytl="19.62" xbr="253.95" ybr="990.58" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="180.34,68.69;168.07,231.69;140.03,585.72" z_order="0">
+    </points>
+  </image>
+  <image id="257" name="frame60ML_1076_crop0.jpg" width="277" height="1005">
+    <points label="points_volume" source="manual" occluded="0" points="179.89,62.11;165.79,233.14;149.92,589.30" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="183.42,42.72;111.13,70.93;91.73,250.77;171.08,220.80;234.55,257.82;241.60,76.22" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1.81" ytl="18.03" xbr="257.47" ybr="996.59" z_order="0">
+    </box>
+  </image>
+  <image id="258" name="frame60ML_1078_crop0.jpg" width="283" height="1011">
+    <points label="points_volume" source="manual" occluded="0" points="181.45,57.11;170.81,234.48;147.75,594.54" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="4.08" ytl="14.54" xbr="266.58" ybr="1011.00" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="183.22,42.92;110.50,67.75;94.54,250.44;169.03,216.74;236.43,255.77;247.07,74.85" z_order="0">
+    </polygon>
+  </image>
+  <image id="259" name="frame60ML_1080_crop0.jpg" width="287" height="1013">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="183.39,32.33;112.30,64.32;92.75,250.92;169.17,224.26;238.48,256.25;249.14,74.98" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="5.67" ytl="19.89" xbr="270.47" ybr="1013.00" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="181.61,53.65;174.50,227.82;146.07,601.03" z_order="0">
+    </points>
+  </image>
+  <image id="260" name="frame60ML_1082_crop0.jpg" width="288" height="1016">
+    <box label="seringue_60" source="manual" occluded="0" xtl="4.90" ytl="2.99" xbr="272.15" ybr="1016.00" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="177.77,56.56;163.51,236.59;142.12,607.34" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="175.98,42.30;104.69,67.25;92.21,252.63;168.85,216.98;234.80,254.41;247.28,65.47" z_order="0">
+    </polygon>
+  </image>
+  <image id="261" name="frame60ML_1095_crop0.jpg" width="299" height="1029">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="172.55,40.53;95.68,70.19;92.98,273.82;241.32,275.17;246.71,67.50" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="14.16" ytl="24.39" xbr="287.78" ybr="1026.99" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="173.89,68.85;164.45,272.47;144.23,667.58" z_order="0">
+    </points>
+  </image>
+  <image id="262" name="frame60ML_1096_crop0.jpg" width="300" height="1032">
+    <box label="seringue_60" source="manual" occluded="0" xtl="9.10" ytl="21.25" xbr="289.81" ybr="1022.58" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="174.59,48.48;99.20,73.60;92.89,276.82;245.80,281.00;252.10,73.62" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="176.69,71.53;168.31,274.73;157.83,672.74" z_order="0">
+    </points>
+  </image>
+  <image id="263" name="frame60ML_1108_crop0.jpg" width="312" height="1067">
+    <box label="seringue_60" source="manual" occluded="0" xtl="10.29" ytl="16.57" xbr="300.52" ybr="1064.86" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="177.07,90.21;172.73,319.80;159.74,748.64" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="177.07,62.06;99.09,98.88;90.43,319.80;257.20,324.13;268.03,94.55" z_order="0">
+    </polygon>
+  </image>
+  <image id="264" name="frame60ML_1110_crop0.jpg" width="315" height="1071">
+    <box label="seringue_60" source="manual" occluded="0" xtl="8.07" ytl="5.24" xbr="305.91" ybr="1070.80" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="184.16,57.42;99.37,94.37;88.50,324.82;255.90,329.17;264.60,98.72" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="184.16,90.03;177.64,324.82;166.77,757.44" z_order="0">
+    </points>
+  </image>
+  <image id="265" name="frame60ML_1120_crop0.jpg" width="326" height="1072">
+    <points label="points_volume" source="manual" occluded="0" points="197.15,65.07;190.62,324.02;166.69,780.98" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="197.15,28.08;107.94,71.60;101.41,324.02;279.84,328.37;288.55,73.77" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="10.01" ytl="1.96" xbr="321.19" ybr="1072.00" z_order="0">
+    </box>
+  </image>
+  <image id="266" name="frame60ML_1124_crop0.jpg" width="329" height="1070">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="199.36,12.02;101.75,53.32;94.24,318.00;280.08,327.39;285.71,55.20" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="11.64" ytl="12.02" xbr="327.01" ybr="1069.30" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="191.85,58.95;189.98,319.88;193.73,798.56" z_order="0">
+    </points>
+  </image>
+  <image id="267" name="frame60ML_1125_crop0.jpg" width="330" height="1069">
+    <points label="points_volume" source="manual" occluded="0" points="200.71,57.99;204.46,313.05;191.34,798.79" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="200.71,12.98;103.19,50.49;95.69,311.18;279.48,322.43;290.73,59.87" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="15.04" ytl="12.98" xbr="328.24" ybr="1069.00" z_order="0">
+    </box>
+  </image>
+  <image id="268" name="frame60ML_1126_crop0.jpg" width="331" height="1071">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="198.37,11.22;104.42,46.92;93.14,325.01;279.16,332.52;294.19,58.20" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="198.37,56.32;194.61,328.76;187.09,802.26" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="21.74" ytl="11.22" xbr="329.89" ybr="1070.80" z_order="0">
+    </box>
+  </image>
+  <image id="269" name="frame60ML_1130_crop0.jpg" width="336" height="1073">
+    <points label="points_volume" source="manual" occluded="0" points="203.84,44.96;196.31,319.80;185.01,809.23" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="196.31,5.43;102.18,39.31;92.77,325.44;288.55,329.21;303.61,48.72" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="17.47" ytl="1.66" xbr="331.84" ybr="1067.90" z_order="0">
+    </box>
+  </image>
+  <image id="270" name="frame60ML_1136_crop0.jpg" width="342" height="1073">
+    <box label="seringue_60" source="manual" occluded="0" xtl="16.72" ytl="1.66" xbr="336.74" ybr="1072.60" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="189.91,31.78;191.79,310.38;184.26,824.29" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="189.91,1.66;92.02,24.25;86.37,312.27;287.79,314.15;295.32,33.66" z_order="0">
+    </polygon>
+  </image>
+  <image id="271" name="frame60ML_1137_crop0.jpg" width="343" height="1072">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="189.45,4.58;95.41,27.14;89.77,311.13;285.36,320.53;294.77,32.79" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="12.66" ytl="4.60" xbr="338.02" ybr="1069.50" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="191.33,34.67;198.85,311.13;189.45,822.68" z_order="0">
+    </points>
+  </image>
+  <image id="272" name="frame60ML_1138_crop0.jpg" width="343" height="1072">
+    <points label="points_volume" source="manual" occluded="0" points="195.09,34.67;195.09,316.77;183.81,826.44" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="25.83" ytl="0.81" xbr="338.02" ybr="1072.00" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="195.09,2.69;86.01,25.26;89.77,316.77;289.13,324.29;304.17,29.02" z_order="0">
+    </polygon>
+  </image>
+  <image id="273" name="frame60ML_1139_crop0.jpg" width="342" height="1068">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="184.10,0.00;90.56,28.91;86.81,311.84;287.29,315.59;298.54,30.79;202.76,0.00" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="191.74,34.53;189.86,309.96;184.24,821.48" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="38.09" ytl="0.00" xbr="342.00" ybr="1068.00" z_order="0">
+    </box>
+  </image>
+  <image id="274" name="frame60ML_1142_crop0.jpg" width="344" height="1070">
+    <box label="seringue_60" source="manual" occluded="0" xtl="19.90" ytl="0.80" xbr="339.03" ybr="1068.20" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="198.24,0.76;89.36,21.41;89.36,314.25;286.47,314.25;297.73,34.55" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="196.36,32.67;194.48,310.49;192.61,821.09" z_order="0">
+    </points>
+  </image>
+  <image id="275" name="frame60ML_1146_crop0.jpg" width="341" height="1068">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="192.11,0.81;83.44,28.91;81.56,311.84;287.67,315.59;298.91,27.04" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="197.73,32.66;201.48,309.96;184.62,810.24" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="15.98" ytl="0.00" xbr="340.13" ybr="1068.00" z_order="0">
+    </box>
+  </image>
+  <image id="276" name="frame60ML_1148_crop0.jpg" width="339" height="1070">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="191.10,2.63;87.86,28.91;82.23,314.25;284.96,321.76;290.60,30.79" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="192.98,40.18;192.98,312.37;183.60,817.34" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="18.40" ytl="0.00" xbr="339.00" ybr="1070.00" z_order="0">
+    </box>
+  </image>
+  <image id="277" name="frame60ML_1150_crop0.jpg" width="337" height="1069">
+    <points label="points_volume" source="manual" occluded="0" points="195.65,37.36;193.77,313.05;178.77,813.79" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="187.74,0.00;94.38,33.61;86.87,316.80;281.92,318.68;289.42,37.36;188.54,0.00" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="15.61" ytl="0.00" xbr="334.43" ybr="1065.40" z_order="0">
+    </box>
+  </image>
+  <image id="278" name="frame60ML_1155_crop0.jpg" width="335" height="1073">
+    <points label="points_volume" source="manual" occluded="0" points="187.27,46.84;189.15,316.03;172.21,813.00" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="15.97" ytl="7.31" xbr="334.10" ybr="1073.00" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="192.92,7.31;93.15,44.96;85.62,317.91;283.28,325.44;290.81,44.96" z_order="0">
+    </polygon>
+  </image>
+  <image id="279" name="frame60ML_1156_crop0.jpg" width="335" height="1072">
+    <box label="seringue_60" source="manual" occluded="0" xtl="16.24" ytl="0.81" xbr="334.07" ybr="1072.00" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="191.14,47.83;191.14,314.89;179.86,811.40" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="193.02,2.69;91.46,47.83;87.70,316.77;281.41,320.53;292.70,47.83" z_order="0">
+    </polygon>
+  </image>
+  <image id="280" name="frame60ML_1158_crop0.jpg" width="335" height="1068">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="190.35,0.00;91.68,42.03;86.06,321.21;284.67,323.08;292.16,47.65;195.04,0.00" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="22.35" ytl="0.00" xbr="335.00" ybr="1063.80" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="189.11,49.52;187.24,319.33;189.11,810.24" z_order="0">
+    </points>
+  </image>
+  <image id="281" name="frame60ML_1162_crop0.jpg" width="331" height="1067">
+    <points label="points_volume" source="manual" occluded="0" points="183.31,52.28;187.06,319.96;181.44,801.05" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="14.84" ytl="1.74" xbr="329.33" ybr="1067.00" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="190.80,7.35;95.33,52.28;85.97,323.71;282.53,323.71;288.14,54.15" z_order="0">
+    </polygon>
+  </image>
+  <image id="282" name="frame60ML_1164_crop0.jpg" width="332" height="1070">
+    <box label="seringue_60" source="manual" occluded="0" xtl="23.47" ytl="0.00" xbr="331.33" ybr="1070.00" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="190.54,12.02;92.93,58.95;87.30,329.27;286.28,327.39;288.15,62.70" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="192.42,58.95;190.54,321.76;183.03,806.07" z_order="0">
+    </points>
+  </image>
+  <image id="283" name="frame60ML_1165_crop0.jpg" width="330" height="1069">
+    <points label="points_volume" source="manual" occluded="0" points="193.21,57.99;193.21,324.30;183.83,800.67" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="193.21,16.73;95.69,54.24;91.94,324.30;275.73,326.18;286.98,59.87" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="16.92" ytl="1.73" xbr="328.24" ybr="1069.00" z_order="0">
+    </box>
+  </image>
+  <image id="284" name="frame60ML_1168_crop0.jpg" width="328" height="1068">
+    <points label="points_volume" source="manual" occluded="0" points="191.60,51.99;180.76,320.81;161.25,795.58" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="22.50" ytl="4.29" xbr="328.00" ybr="1065.60" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="189.43,8.63;100.55,54.16;91.88,320.81;276.15,325.15;282.65,58.49" z_order="0">
+    </polygon>
+  </image>
+  <image id="285" name="T_IMG_3216.jpg" width="1215" height="1620">
+    <box label="seringue_60" source="manual" occluded="0" xtl="277.46" ytl="257.82" xbr="585.77" ybr="1181.50" rotation="14.70" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="505.29,369.44;499.61,386.50;337.61,994.71" z_order="0">
+    </points>
+  </image>
+  <image id="286" name="T_IMG_3217.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="510.98,383.65;505.30,389.34;294.98,1060.07" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="190.05" ytl="314.82" xbr="575.65" ybr="1413.14" rotation="15.50" z_order="0">
+    </box>
+  </image>
+  <image id="287" name="T_IMG_3218.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="590.56,591.13;584.87,602.50;360.35,1301.65" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="297.60" ytl="490.37" xbr="660.21" ybr="1628.21" rotation="14.90" z_order="0">
+    </box>
+  </image>
+  <image id="288" name="T_IMG_3219.jpg" width="1215" height="1620">
+    <box label="seringue_60" source="manual" occluded="0" xtl="328.39" ytl="467.68" xbr="721.53" ybr="1686.60" rotation="54.70" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="906.03,727.55;897.51,733.23;246.66,1207.86" z_order="0">
+    </points>
+  </image>
+  <image id="289" name="T_IMG_3220.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="1065.19,957.76;1056.66,957.76;405.82,935.02" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="132.98" ytl="767.34" xbr="1127.72" ybr="1097.02" z_order="0">
+    </box>
+  </image>
+  <image id="290" name="T_IMG_3221.jpg" width="1215" height="1620">
+    <box label="seringue_60" source="manual" occluded="0" xtl="317.72" ytl="559.86" xbr="815.08" ybr="1614.28" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="590.56,562.71;587.72,576.92;545.08,1230.60" z_order="0">
+    </points>
+  </image>
+  <image id="291" name="T_IMG_3222.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="698.56,1287.44;695.72,1278.92;513.82,613.86" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="43.70" ytl="624.53" xbr="1109.15" ybr="988.31" rotation="76.20" z_order="0">
+    </box>
+  </image>
+  <image id="292" name="T_IMG_3223.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="212.56,1168.07;218.24,1156.71;675.82,653.65" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="41.77" ytl="655.79" xbr="1094.39" ybr="1022.68" rotation="309.50" z_order="0">
+    </box>
+  </image>
+  <image id="293" name="T_IMG_3224.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="76.14,699.13;81.82,701.97;795.19,719.02" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="5.08" ytl="576.90" xbr="1076.56" ybr="903.76" z_order="0">
+    </box>
+  </image>
+  <image id="294" name="T_IMG_3225.jpg" width="1215" height="1620">
+    <box label="seringue_60" source="manual" occluded="0" xtl="273.06" ytl="725.50" xbr="1087.16" ybr="1122.15" rotation="22.40" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="309.19,753.13;320.56,761.65;678.66,929.34" z_order="0">
+    </points>
+  </image>
+  <image id="295" name="T_IMG_3226.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="741.19,403.55;729.82,579.76;707.08,943.55" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="567.79" ytl="353.53" xbr="834.85" ybr="1322.68" rotation="4.60" z_order="0">
+    </box>
+  </image>
+  <image id="296" name="T_IMG_3227.jpg" width="1215" height="1620">
+    <box label="seringue_60" source="manual" occluded="0" xtl="422.30" ytl="265.91" xbr="719.47" ybr="1418.48" rotation="344.10" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="744.03,1321.55;636.03,1017.44;545.08,744.60" z_order="0">
+    </points>
+  </image>
+  <image id="297" name="T_IMG_3228.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="732.66,471.76;732.66,665.02;732.66,903.76" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="582.03" ytl="471.76" xbr="906.03" ybr="1537.55" z_order="0">
+    </box>
+  </image>
+  <image id="298" name="T_IMG_3229.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="400.14,224.50;599.08,767.34;641.72,861.13" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="493.41" ytl="122.74" xbr="817.46" ybr="1630.59" rotation="342.70" z_order="0">
+    </box>
+  </image>
+  <image id="299" name="T_IMG_3230.jpg" width="2880" height="2160">
+    <points label="points_volume" source="manual" occluded="0" points="736.93,1064.72;748.29,1064.72;1900.29,1034.40" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="653.56" ytl="723.66" xbr="2415.66" ybr="1333.77" z_order="0">
+    </box>
+  </image>
+  <image id="300" name="T_IMG_3231.jpg" width="2880" height="2160">
+    <points label="points_volume" source="manual" occluded="0" points="1600.93,272.72;1604.72,291.66;1968.51,1508.08" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1548.88" ytl="101.68" xbr="2187.48" ybr="2032.55" rotation="346.50" z_order="0">
+    </box>
+  </image>
+  <image id="301" name="T_IMG_3232.jpg" width="2880" height="2160">
+    <points label="points_volume" source="manual" occluded="0" points="2400.50,969.98;2385.35,973.77;1138.61,1110.19" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="642.46" ytl="784.47" xbr="2514.46" ybr="1384.33" rotation="354.30" z_order="0">
+    </box>
+  </image>
+  <image id="302" name="T_IMG_3233.jpg" width="2880" height="2160">
+    <box label="seringue_60" source="manual" occluded="0" xtl="532.57" ytl="825.48" xbr="2315.26" ybr="1431.45" rotation="50.90" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1915.45,1746.82;1923.03,1739.24;1191.66,807.03" z_order="0">
+    </points>
+  </image>
+  <image id="303" name="T_IMG_3234.jpg" width="2880" height="2160">
+    <points label="points_volume" source="manual" occluded="0" points="619.45,1606.61;1127.24,1246.61;1377.35,1064.72" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="387.93" ytl="857.67" xbr="2424.72" ybr="1328.35" rotation="142.80" z_order="0">
+    </box>
+  </image>
+  <image id="304" name="T_IMG_3235.jpg" width="1215" height="1620">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="505.29,412.07;525.19,721.86;721.30,713.34;709.93,400.71;613.30,363.76" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="474.10" ytl="301.35" xbr="792.07" ybr="1557.55" rotation="357.30" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="596.24,397.86;618.98,755.97;644.56,1088.50" z_order="0">
+    </points>
+  </image>
+  <image id="305" name="T_IMG_3236.jpg" width="1215" height="1620">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="749.72,784.39;897.51,889.55;1042.45,682.07;996.98,593.97;906.03,579.76" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="985.61,630.92;803.72,855.44;621.82,1097.02" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="521.87" ytl="450.48" xbr="825.58" ybr="1580.38" rotation="35.80" z_order="0">
+    </box>
+  </image>
+  <image id="306" name="T_IMG_3237.jpg" width="1215" height="1620">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="613.30,1188.00;775.30,1196.50;755.40,1440.92;672.98,1463.65;601.93,1412.50" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="678.66,1446.60;692.87,1196.50;704.24,875.34" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="570.50" ytl="403.41" xbr="857.80" ybr="1483.36" rotation="1.40" z_order="0">
+    </box>
+  </image>
+  <image id="307" name="T_IMG_3238.jpg" width="2880" height="2160">
+    <box label="seringue_60" source="manual" occluded="0" xtl="648.85" ytl="831.30" xbr="2622.84" ybr="1345.42" rotation="6.40" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="774.82,837.35;1199.24,882.82;1157.56,1170.82;736.90,1125.30;721.77,962.40" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="721.77,992.72;1203.03,1026.82;1722.19,1083.66" z_order="0">
+    </points>
+  </image>
+  <image id="308" name="T_IMG_3239.jpg" width="2880" height="2160">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="1403.87,735.03;1544.10,663.00;1691.87,655.45;1585.77,234.82;1419.03,231.03;1297.77,314.40" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="1430.40,249.98;1559.24,704.72;1688.08,1231.45" z_order="0">
+    </points>
+    <box label="seringue_60" source="manual" occluded="0" xtl="1413.55" ytl="131.72" xbr="1910.89" ybr="2072.46" rotation="346.90" z_order="0">
+    </box>
+  </image>
+  <image id="309" name="T_IMG_3240.jpg" width="2880" height="2160">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="2127.66,1185.98;2070.82,1367.87;1968.51,1473.98;2392.93,1678.61;2521.77,1583.87;2540.72,1401.98" z_order="0">
+    </polygon>
+    <box label="seringue_60" source="manual" occluded="0" xtl="624.17" ytl="824.43" xbr="2709.27" ybr="1362.77" rotation="23.60" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2499.03,1583.87;1998.82,1371.66;1506.19,1117.77" z_order="0">
+    </points>
+  </image>
+  <image id="310" name="T_IMG_3241.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="496.77" ytl="363.76" xbr="715.60" ybr="1281.76" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="590.56,471.76;590.56,485.97;604.77,1003.23" z_order="0">
+    </points>
+  </image>
+  <image id="311" name="T_IMG_3242.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="213.88" ytl="649.85" xbr="1023.85" ybr="850.30" rotation="340.60" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="908.87,628.07;894.66,633.76;479.72,790.07" z_order="0">
+    </points>
+  </image>
+  <image id="312" name="T_IMG_3243.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="505.60" ytl="419.39" xbr="705.93" ybr="1232.23" rotation="351.60" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="687.19,1148.18;684.35,1139.65;596.24,696.28" z_order="0">
+    </points>
+  </image>
+  <image id="313" name="T_IMG_3244.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="210.50" ytl="577.57" xbr="1034.77" ybr="800.35" rotation="337.60" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="334.77,821.34;343.30,812.81;741.19,628.07" z_order="0">
+    </points>
+  </image>
+  <image id="314" name="T_IMG_3245.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="576.35,503.02;576.35,514.39;576.35,1025.97" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="442.77" ytl="434.81" xbr="701.40" ybr="1375.55" z_order="0">
+    </box>
+  </image>
+  <image id="315" name="T_IMG_3246.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="539.43" ytl="558.05" xbr="760.99" ybr="1383.94" rotation="329.90" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="780.98,1207.86;772.45,1199.34;530.87,801.44" z_order="0">
+    </points>
+  </image>
+  <image id="316" name="T_IMG_3247.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="348.98,1085.65;360.35,1082.81;746.87,923.65" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="244.44" ytl="854.58" xbr="1009.21" ybr="1072.33" rotation="343.10" z_order="0">
+    </box>
+  </image>
+  <image id="317" name="T_IMG_3248.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="475.10" ytl="415.59" xbr="745.22" ybr="1367.73" rotation="315.60" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="280.77,628.07;286.45,636.60;655.93,963.44" z_order="0">
+    </points>
+  </image>
+  <image id="318" name="T_IMG_3249.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="238.10" ytl="721.90" xbr="1025.40" ybr="932.18" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="326.24,821.34;326.24,818.50;766.77,807.13" z_order="0">
+    </points>
+  </image>
+  <image id="319" name="T_IMG_3250.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="634.79" ytl="399.90" xbr="891.00" ybr="1379.18" rotation="22.60" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="576.35,1259.02;579.19,1253.34;803.72,738.92" z_order="0">
+    </points>
+  </image>
+  <image id="320" name="T_IMG_3251.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="207.39" ytl="927.72" xbr="1099.38" ybr="1124.21" rotation="336.60" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="977.32,877.50;959.54,885.12;512.53,1062.91" z_order="0">
+    </points>
+  </image>
+  <image id="321" name="T_IMG_3252.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="901.12,775.91;883.34,783.53;530.31,953.69" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="300.94" ytl="833.22" xbr="1014.06" ybr="987.18" rotation="334.20" z_order="0">
+    </box>
+  </image>
+  <image id="322" name="T_IMG_3253.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="546.07" ytl="468.96" xbr="724.31" ybr="1330.02" rotation="48.40" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="873.18,654.00;741.11,780.99;576.02,930.84" z_order="0">
+    </points>
+  </image>
+  <image id="323" name="T_IMG_3254.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="527.92" ytl="429.36" xbr="713.68" ybr="1393.26" rotation="335.40" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="799.53,1250.85;703.01,1060.37;601.42,841.94" z_order="0">
+    </points>
+  </image>
+  <image id="324" name="T_IMG_3255.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="582.30" ytl="354.03" xbr="796.04" ybr="1288.43" rotation="39.20" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="428.71,1149.26;535.39,1012.11;685.24,841.94" z_order="0">
+    </points>
+  </image>
+  <image id="325" name="T_IMG_3256.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="87.87" ytl="808.67" xbr="1113.17" ybr="1028.02" rotation="333.20" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="624.28,915.60;385.54,1037.51;217.91,1139.10" z_order="0">
+    </points>
+  </image>
+  <image id="326" name="T_IMG_3257.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="492.21" ytl="240.00" xbr="723.33" ybr="1398.16" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="626.82,1309.27;619.20,1078.15;621.74,773.37" z_order="0">
+    </points>
+  </image>
+  <image id="327" name="T_IMG_3258.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="444.82" ytl="384.16" xbr="679.48" ybr="1563.85" rotation="317.00" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="207.75,626.06;367.76,798.77;573.48,1034.97" z_order="0">
+    </points>
+  </image>
+  <image id="328" name="T_IMG_3259.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="430.90" ytl="302.70" xbr="683.34" ybr="1521.00" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="520.90,401.49;527.49,638.56;534.07,961.24" z_order="0">
+    </points>
+  </image>
+  <image id="329" name="T_IMG_3260.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="441.40" ytl="476.51" xbr="690.92" ybr="1549.41" rotation="322.30" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="292.61,667.10;369.44,779.05;610.90,1092.95" z_order="0">
+    </points>
+  </image>
+  <image id="330" name="T_IMG_3261.jpg" width="2880" height="2160">
+    <box label="seringue_10" source="manual" occluded="0" xtl="1334.33" ytl="-43.55" xbr="1729.98" ybr="2146.07" rotation="304.60" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2344.54,1559.85;1741.61,1196.93;1606.98,1094.49" z_order="0">
+    </points>
+  </image>
+  <image id="331" name="T_IMG_3262.jpg" width="2880" height="2160">
+    <box label="seringue_10" source="manual" occluded="0" xtl="1476.47" ytl="110.75" xbr="1846.06" ybr="2401.74" rotation="50.40" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2408.93,608.63;1694.78,1223.27;1776.73,1147.17" z_order="0">
+    </points>
+  </image>
+  <image id="332" name="T_IMG_3263.jpg" width="2880" height="2160">
+    <box label="seringue_10" source="manual" occluded="0" xtl="651.00" ytl="894.50" xbr="2415.40" ybr="1338.10" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="830.51,1107.86;877.92,1107.86;1809.19,1118.02" z_order="0">
+    </points>
+  </image>
+  <image id="333" name="T_IMG_3264.jpg" width="2880" height="2160">
+    <box label="seringue_10" source="manual" occluded="0" xtl="1598.79" ytl="269.10" xbr="2039.03" ybr="1962.38" rotation="346.70" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="1643.26,467.83;1660.19,528.78;1870.15,1402.48" z_order="0">
+    </points>
+  </image>
+  <image id="334" name="T_IMG_3265.jpg" width="2880" height="2160">
+    <box label="seringue_10" source="manual" occluded="0" xtl="536.87" ytl="875.62" xbr="2298.67" ybr="1235.39" rotation="338.00" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="2063.17,731.97;2032.70,755.67;1145.45,1124.79" z_order="0">
+    </points>
+  </image>
+  <image id="335" name="T_IMG_3266.jpg" width="2880" height="2160">
+    <points label="points_volume" source="manual" occluded="0" points="2053.02,1365.23;2019.15,1355.07;1175.93,1178.98" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="670.47" ytl="1025.91" xbr="2204.08" ybr="1429.10" rotation="11.30" z_order="0">
+    </box>
+  </image>
+  <image id="336" name="T_IMG_3267.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="496.90" ytl="403.08" xbr="695.24" ybr="1431.58" rotation="10.20" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="649.68,531.07;614.12,721.55;560.78,1011.09" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="672.50,495.50;601.42,518.37;570.94,708.86;695.39,726.63;733.49,533.61" z_order="0">
+    </polygon>
+  </image>
+  <image id="337" name="T_IMG_3268.jpg" width="1215" height="1620">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="939.20,757.10;883.34,729.17;738.60,830.80;809.69,919.66;954.46,812.99" z_order="0">
+    </polygon>
+    <box label="seringue_10" source="manual" occluded="0" xtl="496.96" ytl="519.49" xbr="687.56" ybr="1502.22" rotation="55.00" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="911.28,757.11;781.75,863.79;548.08,1018.71" z_order="0">
+    </points>
+  </image>
+  <image id="338" name="T_IMG_3269.jpg" width="1215" height="1620">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="639.52,1417.47;690.32,1376.83;626.82,1204.12;520.15,1244.76;576.00,1422.50" z_order="0">
+    </polygon>
+    <box label="seringue_10" source="manual" occluded="0" xtl="386.51" ytl="499.56" xbr="600.43" ybr="1520.14" rotation="342.60" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="652.22,1404.77;583.64,1226.98;504.91,950.14" z_order="0">
+    </points>
+  </image>
+  <image id="339" name="T_IMG_3270.jpg" width="1215" height="1620">
+    <points label="points_volume" source="manual" occluded="0" points="471.89,1386.99;545.55,1178.72;680.16,871.40" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="451.57,1397.15;405.85,1348.89;487.13,1145.71;609.04,1206.66;530.31,1407.31" z_order="0">
+    </polygon>
+    <box label="seringue_10" source="manual" occluded="0" xtl="525.42" ytl="326.15" xbr="768.14" ybr="1517.43" rotation="22.30" z_order="0">
+    </box>
+  </image>
+  <image id="340" name="T_IMG_3271.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="568.40" ytl="493.00" xbr="819.85" ybr="1572.40" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="692.90,515.80;639.52,556.47;636.98,691.08;758.89,696.16;756.35,559.01" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="680.16,536.15;680.16,680.92;670.00,942.52" z_order="0">
+    </points>
+  </image>
+  <image id="341" name="T_IMG_3272.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="57.42" ytl="926.42" xbr="1157.32" ybr="1194.56" rotation="33.30" z_order="0">
+    </box>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="155.40,799.30;155.43,862.77;282.42,944.04;348.45,832.29;216.38,761.18" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="155.94,819.59;293.09,908.49;524.21,1053.26" z_order="0">
+    </points>
+  </image>
+  <image id="342" name="T_IMG_3273.jpg" width="1215" height="1620">
+    <box label="seringue_10" source="manual" occluded="0" xtl="499.00" ytl="384.15" xbr="707.50" ybr="1365.37" z_order="0">
+    </box>
+    <points label="points_volume" source="manual" occluded="0" points="575.78,471.95;577.98,649.76;582.15,928.54" z_order="0">
+    </points>
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="584.56,463.17;531.88,474.15;538.24,649.76;657.00,647.56;650.20,467.56" z_order="0">
+    </polygon>
+  </image>
+  <image id="343" name="T_IMG_3274.jpg" width="1215" height="1620">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="988.24,810.00;961.90,766.10;801.88,803.41;828.00,915.37;997.02,871.46" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="979.68,810.00;810.66,849.51;558.00,908.78" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="153.37" ytl="814.68" xbr="1075.13" ybr="1008.79" rotation="347.60" z_order="0">
+    </box>
+  </image>
+  <image id="344" name="T_IMG_3275.jpg" width="1215" height="1620">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="724.83,1194.15;781.90,1167.80;727.02,985.61;615.07,1016.34;663.59,1205.12" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="735.80,1185.37;683.12,998.78;610.90,722.20" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="497.51" ytl="253.83" xbr="721.18" ybr="1289.72" rotation="344.60" z_order="0">
+    </box>
+  </image>
+  <image id="345" name="T_IMG_3276.jpg" width="1215" height="1620">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="200.20,1025.12;182.85,957.07;342.88,860.49;410.93,974.63;257.27,1069.02" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="226.76,1036.10;384.80,941.71;641.63,788.05" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="64.43" ytl="665.93" xbr="1113.30" ybr="883.53" rotation="328.80" z_order="0">
+    </box>
+  </image>
+  <image id="346" name="T_IMG_3277.jpg" width="1215" height="1620">
+    <polygon label="liquide_transparent" source="manual" occluded="0" points="224.60,588.30;204.80,643.17;351.88,768.29;428.71,667.32;274.83,550.98" z_order="0">
+    </polygon>
+    <points label="points_volume" source="manual" occluded="0" points="233.12,594.88;375.80,709.02;610.90,906.59" z_order="0">
+    </points>
+    <box label="seringue_10" source="manual" occluded="0" xtl="43.47" ytl="763.29" xbr="1098.08" ybr="988.58" rotation="38.60" z_order="0">
+    </box>
+  </image>
+</annotations>

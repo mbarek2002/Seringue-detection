@@ -1,0 +1,7 @@
+,train,val,test,total
+seringue_10,37,9,9,55
+seringue_20,84,17,17,118
+seringue_60,114,25,25,164
+liquide_marron,62,12,12,86
+liquide_orange,42,9,9,60
+liquide_transparent,79,18,18,115
