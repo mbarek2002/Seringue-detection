@@ -60,6 +60,37 @@ Résultats dans `resultats/predictions/` :
 - une image annotée par photo (boîtes, type, couleur, volume, 3 points clés) ;
 - `predictions.csv` : une ligne par seringue (type, capacité, couleur, volume, confiance).
 
+### Tester sur une seule photo (résultats détaillés)
+
+```bash
+python scripts/analyser_photo.py chemin/vers/photo.jpg
+python scripts/analyser_photo.py chemin/vers/photo.jpg --device cpu    # sans GPU
+```
+
+Le modèle final (`modele_final/best.pt`) est utilisé par défaut. Pour chaque seringue
+détectée, le script affiche :
+
+- le **type** (10, 20 ou 60 ml) et la confiance ;
+- la **boîte englobante** en pixels (x1, y1, x2, y2) ;
+- les **3 points clés** en pixels : `grad_0`, `grad_max`, `niveau` ;
+- la **couleur du liquide** et la boîte du liquide ;
+- le **volume** estimé (en ml).
+
+Exemple de sortie :
+
+```
+Seringue 1 : seringue_10 (confiance 0.96)
+  Boîte (x1, y1, x2, y2) : [3, 20, 100, 455]
+  grad_0   : (52, 49)
+  grad_max : (59, 269)
+  niveau   : (57, 136)
+  Couleur du liquide : transparent
+  Volume : 3.9 ml / 10 ml
+```
+
+Résultats dans `resultats/analyse/` : `<photo>.jpg` (image annotée) et `<photo>.json`
+(tous les résultats détaillés).
+
 ---
 
 ## 4. Reproduire tout le projet, étape par étape
